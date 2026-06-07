@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calidad y Auditoría de los SI — Práctica de test 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Spline+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand" data-goto="inicio" role="button" tabindex="0">
+      <span class="brand-mark">TE</span>
+      <span class="brand-text">Calidad y Auditoría SI<small>Práctica de test · 2026</small></span>
+    </div>
+    <nav class="topnav">
+      <button class="nav-btn" data-goto="inicio">Inicio</button>
+      <button class="nav-btn" data-goto="estadisticas">Progreso</button>
+      <button class="nav-btn" data-goto="ajustes">Ajustes</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- Estado de carga / error -->
+    <section id="vista-carga" class="vista activa">
+      <div class="cargando">
+        <div class="spinner" aria-hidden="true"></div>
+        <p id="carga-msg">Cargando banco de preguntas…</p>
+      </div>
+    </section>
+
+    <!-- INICIO -->
+    <section id="vista-inicio" class="vista">
+      <div class="hero">
+        <p class="eyebrow">Banco validado · 150 test + 14 desarrollo</p>
+        <h1>Prepara el examen<br><span class="hl">practicando de verdad</span></h1>
+        <p class="hero-sub">Cuatro formas de estudiar sobre el mismo banco. Las que fallas vuelven más a menudo y las que más caen en examen pesan más. Las de desarrollo se autoevalúan por puntos clave.</p>
+      </div>
+
+      <div class="resumen-cinta" id="resumen-cinta"></div>
+
+      <div class="modos">
+        <button class="modo modo--repaso" data-modo="repaso">
+          <span class="modo-num">01</span>
+          <h3>Repaso por tema</h3>
+          <p>Elige uno o varios temas. Sin prisa, con la respuesta y la fuente del material tras cada pregunta.</p>
+          <span class="modo-cta">Elegir temas →</span>
+        </button>
+        <button class="modo modo--espaciada" data-modo="espaciada">
+          <span class="modo-num">02</span>
+          <h3>Repetición espaciada</h3>
+          <p>El motor Leitner prioriza lo que más fallas, ponderado por la frecuencia histórica en examen.</p>
+          <span class="modo-cta">Empezar sesión →</span>
+        </button>
+        <button class="modo modo--examen" data-modo="examen">
+          <span class="modo-num">03</span>
+          <h3>Examen simulado</h3>
+          <p>Selección proporcional por tema, cronómetro y nota final sobre 10. Revisión al terminar.</p>
+          <span class="modo-cta">Configurar →</span>
+        </button>
+        <button class="modo modo--frecuencia" data-modo="frecuencia">
+          <span class="modo-num">04</span>
+          <h3>Alta frecuencia</h3>
+          <p>Solo las preguntas que han caído tres o más veces. El repaso de máxima rentabilidad.</p>
+          <span class="modo-cta">Ir al grano →</span>
+        </button>
+        <button class="modo modo--desarrollo" data-modo="desarrollo">
+          <span class="modo-num">05</span>
+          <h3>Preguntas de desarrollo</h3>
+          <p>Las preguntas abiertas de las diapositivas. Te autoevalúas marcando los puntos clave que cubriste y comparas con la respuesta modelo.</p>
+          <span class="modo-cta">Practicar abiertas →</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SELECTOR DE TEMAS (repaso) -->
+    <section id="vista-temas" class="vista">
+      <button class="volver" data-goto="inicio">← Volver</button>
+      <h2 class="titulo-vista">Elige los temas</h2>
+      <p class="subtitulo-vista">Marca los bloques que quieras repasar. Puedes seleccionar varios.</p>
+      <div class="temas-grid" id="temas-grid"></div>
+      <div class="temas-acciones">
+        <label class="check-todos"><input type="checkbox" id="temas-todos" /> Seleccionar todos</label>
+        <button class="btn-primario" id="temas-empezar" disabled>Empezar repaso</button>
+      </div>
+    </section>
+
+    <!-- CONFIG EXAMEN -->
+    <section id="vista-config-examen" class="vista">
+      <button class="volver" data-goto="inicio">← Volver</button>
+      <h2 class="titulo-vista">Examen simulado</h2>
+      <p class="subtitulo-vista">Las preguntas se reparten entre temas respetando el peso real del banco.</p>
+      <div class="config-bloque">
+        <span class="config-label">Número de preguntas</span>
+        <div class="opt-group" id="examen-n">
+          <button class="opt-btn activa" data-n="20">20</button>
+          <button class="opt-btn" data-n="40">40</button>
+          <button class="opt-btn" data-n="150">Todas (150)</button>
+        </div>
+      </div>
+      <div class="config-bloque">
+        <span class="config-label">Tiempo</span>
+        <div class="opt-group" id="examen-tiempo">
+          <button class="opt-btn activa" data-min="0">Sin límite</button>
+          <button class="opt-btn" data-min="30">30 min</button>
+          <button class="opt-btn" data-min="60">60 min</button>
+        </div>
+      </div>
+      <button class="btn-primario grande" id="examen-empezar">Comenzar examen</button>
+    </section>
+
+    <!-- QUIZ (repaso / espaciada / frecuencia) -->
+    <section id="vista-quiz" class="vista">
+      <div class="quiz-cab">
+        <button class="volver" id="quiz-salir">← Salir</button>
+        <div class="quiz-meta">
+          <span id="quiz-modo-etq" class="pill"></span>
+          <span id="quiz-progreso-txt" class="mono"></span>
+        </div>
+      </div>
+      <div class="barra"><div class="barra-relleno" id="quiz-barra"></div></div>
+      <div class="tarjeta-pregunta" id="quiz-tarjeta"></div>
+    </section>
+
+    <!-- EXAMEN -->
+    <section id="vista-examen" class="vista">
+      <div class="quiz-cab">
+        <button class="volver" id="examen-abandonar">← Abandonar</button>
+        <div class="quiz-meta">
+          <span id="examen-reloj" class="pill reloj mono">00:00</span>
+          <span id="examen-progreso-txt" class="mono"></span>
+        </div>
+      </div>
+      <div class="barra"><div class="barra-relleno" id="examen-barra"></div></div>
+      <div class="tarjeta-pregunta" id="examen-tarjeta"></div>
+      <div class="examen-nav">
+        <button class="btn-sec" id="examen-anterior">Anterior</button>
+        <button class="btn-primario" id="examen-siguiente">Siguiente</button>
+        <button class="btn-primario" id="examen-finalizar" hidden>Finalizar y corregir</button>
+      </div>
+    </section>
+
+    <!-- RESULTADO EXAMEN -->
+    <section id="vista-resultado" class="vista">
+      <div class="resultado-cab" id="resultado-cab"></div>
+      <div class="resultado-acciones">
+        <button class="btn-primario" data-goto="inicio">Volver al inicio</button>
+        <button class="btn-sec" id="resultado-revisar">Revisar respuestas</button>
+      </div>
+      <div class="revision" id="resultado-revision" hidden></div>
+    </section>
+
+    <!-- QUIZ DESARROLLO -->
+    <section id="vista-desarrollo" class="vista">
+      <div class="quiz-cab">
+        <button class="volver" id="des-salir">← Salir</button>
+        <div class="quiz-meta">
+          <span class="pill">Preguntas de desarrollo</span>
+          <span id="des-progreso-txt" class="mono"></span>
+        </div>
+      </div>
+      <div class="barra"><div class="barra-relleno" id="des-barra"></div></div>
+      <div class="tarjeta-pregunta" id="des-tarjeta"></div>
+    </section>
+
+    <!-- ESTADISTICAS -->
+    <section id="vista-estadisticas" class="vista">
+      <button class="volver" data-goto="inicio">← Volver</button>
+      <h2 class="titulo-vista">Tu progreso</h2>
+      <div id="stats-vacio" class="vacio" hidden>
+        <p>Aún no hay datos. En cuanto respondas algunas preguntas, aquí verás tu evolución.</p>
+        <button class="btn-primario" data-goto="inicio">Empezar a practicar</button>
+      </div>
+      <div id="stats-contenido">
+        <div class="stats-tarjetas" id="stats-tarjetas"></div>
+        <h3 class="bloque-titulo">Acierto por tema</h3>
+        <div class="stats-temas" id="stats-temas"></div>
+        <div class="stats-doble">
+          <div>
+            <h3 class="bloque-titulo">Preguntas que más fallas</h3>
+            <div id="stats-falladas"></div>
+          </div>
+          <div>
+            <h3 class="bloque-titulo">Últimos exámenes</h3>
+            <div id="stats-examenes"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AJUSTES -->
+    <section id="vista-ajustes" class="vista">
+      <button class="volver" data-goto="inicio">← Volver</button>
+      <h2 class="titulo-vista">Ajustes y datos</h2>
+      <p class="subtitulo-vista">Tu progreso se guarda solo en este navegador. Expórtalo para tener copia o pasarlo a otro dispositivo.</p>
+      <div class="ajustes-fila">
+        <div>
+          <h4>Exportar progreso</h4>
+          <p class="ajustes-desc">Descarga un archivo con tus respuestas, cajas Leitner y notas de examen.</p>
+        </div>
+        <button class="btn-sec" id="btn-exportar">Descargar copia</button>
+      </div>
+      <div class="ajustes-fila">
+        <div>
+          <h4>Importar progreso</h4>
+          <p class="ajustes-desc">Carga un archivo exportado antes. Reemplaza el progreso actual.</p>
+        </div>
+        <label class="btn-sec" for="input-importar">Cargar archivo</label>
+        <input type="file" id="input-importar" accept="application/json" hidden />
+      </div>
+      <div class="ajustes-fila peligro">
+        <div>
+          <h4>Borrar progreso</h4>
+          <p class="ajustes-desc">Elimina todo el progreso de este navegador. No se puede deshacer.</p>
+        </div>
+        <button class="btn-peligro" id="btn-borrar">Borrar todo</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

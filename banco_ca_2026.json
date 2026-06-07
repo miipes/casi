@@ -1,0 +1,3252 @@
+{
+  "meta": {
+    "titulo": "Calidad y Auditoría de los SI — Banco de test 2026",
+    "asignatura": "Calidad y Auditoría de los Sistemas de Información",
+    "universidad": "UNIR",
+    "version": "2026",
+    "generado": "2026-06-07",
+    "totalPreguntas": 150,
+    "totalDesarrollo": 14,
+    "fuente": "120 preguntas únicas de 9 exámenes (2023-2025) + 30 preguntas de test de las diapositivas (respuesta validada con el material UNIR) + 14 de desarrollo",
+    "campos": {
+      "frecuencia": "Nº de apariciones en los 9 exámenes históricos",
+      "correcta": "Índice 0-2 de la opción correcta tal cual aparece aquí; las opciones se barajan al presentarlas",
+      "tipo": "'test' (opción múltiple) o 'desarrollo' (respuesta abierta con autoevaluación por puntos clave)",
+      "confirmada": "false en desarrollo redactado por IA (pendiente de validar con el material)"
+    },
+    "temas": [
+      {
+        "id": "1",
+        "nombre": "Introducción a los SGSI",
+        "orden": 1,
+        "test": 11,
+        "desarrollo": 0,
+        "total": 11
+      },
+      {
+        "id": "2",
+        "nombre": "Planificación de la seguridad",
+        "orden": 2,
+        "test": 16,
+        "desarrollo": 1,
+        "total": 16
+      },
+      {
+        "id": "3",
+        "nombre": "Protección de activos I",
+        "orden": 3,
+        "test": 9,
+        "desarrollo": 3,
+        "total": 9
+      },
+      {
+        "id": "4",
+        "nombre": "Protección de activos II",
+        "orden": 4,
+        "test": 13,
+        "desarrollo": 2,
+        "total": 13
+      },
+      {
+        "id": "5",
+        "nombre": "Controles internos de los SGSI",
+        "orden": 5,
+        "test": 16,
+        "desarrollo": 1,
+        "total": 16
+      },
+      {
+        "id": "6",
+        "nombre": "Tipos de auditoría",
+        "orden": 6,
+        "test": 14,
+        "desarrollo": 0,
+        "total": 14
+      },
+      {
+        "id": "7",
+        "nombre": "Metodologías de recolección",
+        "orden": 7,
+        "test": 13,
+        "desarrollo": 2,
+        "total": 13
+      },
+      {
+        "id": "8",
+        "nombre": "Análisis de vulnerabilidades",
+        "orden": 8,
+        "test": 17,
+        "desarrollo": 1,
+        "total": 17
+      },
+      {
+        "id": "9",
+        "nombre": "Proceso de la auditoría",
+        "orden": 9,
+        "test": 10,
+        "desarrollo": 2,
+        "total": 10
+      },
+      {
+        "id": "10",
+        "nombre": "Plan de continuidad y PRD",
+        "orden": 10,
+        "test": 13,
+        "desarrollo": 2,
+        "total": 13
+      },
+      {
+        "id": "11",
+        "nombre": "Marco legal y normativo",
+        "orden": 11,
+        "test": 9,
+        "desarrollo": 0,
+        "total": 9
+      },
+      {
+        "id": "12",
+        "nombre": "Organismos y certificaciones",
+        "orden": 12,
+        "test": 9,
+        "desarrollo": 0,
+        "total": 9
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "id": "CA-001",
+      "tipo": "test",
+      "tema": "1",
+      "temaNombre": "Introducción a los SGSI",
+      "enunciado": "¿Cuál es el objetivo de un SGSI?",
+      "opciones": [
+        "Minimizar el riesgo y garantizar la continuidad de negocio de forma proactiva, limitando el impacto de una violación de la seguridad.",
+        "Conseguir las certificaciones de calidad de nuestro sistema de información.",
+        "Detectar posibles problemas de seguridad, aconsejar cómo solucionarlos y evitar posibles ataques o errores de seguridad que menoscaben la actividad de nuestra empresa y su prestigio."
+      ],
+      "correcta": 0,
+      "justificacion": "El SGSI es proactivo: gestiona el riesgo para limitar el impacto de una brecha y mantener la continuidad del negocio. Las certificaciones o la mera detección son consecuencias o tareas parciales, no su objetivo.",
+      "fuente": "Material Tema 1 (definición de SGSI)",
+      "examenes": "2023-A#36, 2024-A#36, 2024-B#36, 2024-C#36, 2025-B#36, 2025-G#36",
+      "frecuencia": 6,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-002",
+      "tipo": "test",
+      "tema": "1",
+      "temaNombre": "Introducción a los SGSI",
+      "enunciado": "La auditoría informática es necesaria para:",
+      "opciones": [
+        "Conseguir las certificaciones de calidad de nuestro sistema de información.",
+        "Detectar posibles problemas de seguridad, aconsejar cómo solucionarlos y evitar posibles ataques o errores de seguridad que menoscaben la actividad de nuestra empresa y su prestigio.",
+        "Asegurar que los costes de producción no exceden a los beneficios que reporta nuestro negocio."
+      ],
+      "correcta": 1,
+      "justificacion": "La auditoría detecta problemas de seguridad, aconseja soluciones y previene ataques que dañen la actividad y el prestigio. Lograr certificaciones o controlar costes no es su finalidad funcional.",
+      "fuente": "Test Tema 1, P6",
+      "examenes": "2023-A#38, 2024-A#38, 2024-B#38, 2024-C#38, 2025-B#38, 2025-G#38",
+      "frecuencia": 6,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-003",
+      "tipo": "test",
+      "tema": "1",
+      "temaNombre": "Introducción a los SGSI",
+      "enunciado": "¿Qué es un activo de información?",
+      "opciones": [
+        "El conjunto de documentos de una empresa.",
+        "El conjunto de documentos y equipos de una empresa.",
+        "Todo aquel elemento que posee un valor para nuestra empresa y que es necesario para poder llevar a cabo su actividad de negocio."
+      ],
+      "correcta": 2,
+      "justificacion": "Activo de información es todo elemento con valor para la empresa y necesario para su actividad; el concepto va más allá de documentos o equipos concretos.",
+      "fuente": "Test Tema 1, P3",
+      "examenes": "2023-A#39, 2024-A#39, 2024-B#39, 2024-C#39, 2025-B#39, 2025-G#39",
+      "frecuencia": 6,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-004",
+      "tipo": "test",
+      "tema": "1",
+      "temaNombre": "Introducción a los SGSI",
+      "enunciado": "Los tres principios fundamentales de los SGSI son:",
+      "opciones": [
+        "Confidencialidad, integridad y autenticación.",
+        "Cifrado, integridad y disponibilidad.",
+        "Confidencialidad, integridad y disponibilidad."
+      ],
+      "correcta": 2,
+      "justificacion": "Los pilares del SGSI son la tríada CID: confidencialidad, integridad y disponibilidad. La autenticación o el cifrado son mecanismos, no principios.",
+      "fuente": "Test Tema 1, P1",
+      "examenes": "2023-A#40, 2024-A#40, 2024-B#40, 2024-C#40, 2025-B#40, 2025-G#40",
+      "frecuencia": 6,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-005",
+      "tipo": "test",
+      "tema": "1",
+      "temaNombre": "Introducción a los SGSI",
+      "enunciado": "¿Cuál de estas afirmaciones es correcta?",
+      "opciones": [
+        "La confidencialidad de los activos de información, se satisface si logra garantizar que éstos no son modificados por terceras partes no autorizadas.",
+        "La integridad de los activos de información, se satisface si logra garantizar que éstos no son modificados por terceras partes no autorizadas.",
+        "La disponibilidad de los activos de información, se satisface si logra garantizar que éstos no son modificados por terceras partes no autorizadas."
+      ],
+      "correcta": 1,
+      "justificacion": "La integridad garantiza que la información no sea modificada por terceros no autorizados; confidencialidad es el acceso y disponibilidad el uso cuando se necesita.",
+      "fuente": "Material Tema 1 (definición de integridad CID)",
+      "examenes": "2024-B#30, 2025-C#29, 2025-D#30",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-006",
+      "tipo": "test",
+      "tema": "1",
+      "temaNombre": "Introducción a los SGSI",
+      "enunciado": "El desarrollo de un sistema de información consta de una serie de fases:",
+      "opciones": [
+        "FASE 1. Fase de iniciación; FASE 2. Fase de desarrollo y de adquisición; FASE 3. Fase de implementación; FASE 4. Fase de operación y mantenimiento; y FASE 5. Terminación.",
+        "FASE 1. Fase de iniciación; FASE 2. Fase de desarrollo y de adquisición; FASE 3. Fase de implementación; y FASE 4. Fase de operación y mantenimiento.",
+        "FASE 1. Fase de iniciación; FASE 2. Fase de implementación; FASE 3. Fase de operación y mantenimiento; y FASE 4. Terminación."
+      ],
+      "correcta": 0,
+      "justificacion": "El ciclo de vida (SDLC) del material tiene cinco fases: iniciación, desarrollo/adquisición, implementación, operación y mantenimiento, y terminación.",
+      "fuente": "Material Tema 2 (ciclo de vida SDLC, 5 fases)",
+      "examenes": "2025-A#35, 2025-C#35, 2025-D#35",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-007",
+      "tipo": "test",
+      "tema": "1",
+      "temaNombre": "Introducción a los SGSI",
+      "enunciado": "Teniendo en cuenta el flujo normal de información entre un origen y un destino, se pueden distinguir cuatro tipos de ataques:",
+      "opciones": [
+        "Ataques por interceptación del flujo de información, Ataques por interrupción del flujo de información, Ataques por desautorización del flujo de información, y Ataques por generación e inyección de información.",
+        "Ataques por interceptación del flujo de información, Ataques por interrupción del flujo de información, Ataques por modificación del flujo de información, y Ataques por desautenticación del acceso a la información.",
+        "Ataques por interceptación del flujo de información, Ataques por interrupción del flujo de información, Ataques por modificación del flujo de información, y Ataques por generación e inyección de información."
+      ],
+      "correcta": 2,
+      "justificacion": "Los cuatro ataques al flujo son interceptación, interrupción, modificación y generación/inyección, asociados a confidencialidad, disponibilidad, integridad y autenticidad.",
+      "fuente": "Material Tema 1 (4 tipos de ataques)",
+      "examenes": "2025-A#36, 2025-C#36, 2025-D#36",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-008",
+      "tipo": "test",
+      "tema": "1",
+      "temaNombre": "Introducción a los SGSI",
+      "enunciado": "Se puede definir funcionalmente la Auditoría informática como:",
+      "opciones": [
+        "El conjunto de procedimientos y técnicas para gestionar de forma sistemática los activos de información de una organización.",
+        "El conjunto de procedimientos y técnicas para evaluar y controlar un sistema de información, con el fin de constatar si sus actividades son correctas y de acuerdo a las normativas informáticas y generales prefijadas en la organización.",
+        "El conjunto de procedimientos y técnicas para crear, implementar, operar, supervisar, revisar, mantener y mejorar la seguridad de la información."
+      ],
+      "correcta": 1,
+      "justificacion": "Funcionalmente la auditoría es el conjunto de procedimientos y técnicas para evaluar y controlar un SI y constatar si cumple las normativas fijadas por la organización.",
+      "fuente": "Material Tema 1",
+      "examenes": "2025-A#37, 2025-C#37, 2025-D#37",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-009",
+      "tipo": "test",
+      "tema": "1",
+      "temaNombre": "Introducción a los SGSI",
+      "enunciado": "Los ficheros de log son fundamentales para:",
+      "opciones": [
+        "Garantizar la integridad de los activos de información.",
+        "Realizar auditorías.",
+        "Implementar sistemas de autorización."
+      ],
+      "correcta": 1,
+      "justificacion": "Los logs registran la actividad del sistema, por lo que son la base de evidencia para realizar auditorías.",
+      "fuente": "Test Tema 1, P7",
+      "examenes": "2025-A#38, 2025-C#38, 2025-D#38",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-010",
+      "tipo": "test",
+      "tema": "1",
+      "temaNombre": "Introducción a los SGSI",
+      "enunciado": "Las reglas de oro de los SGSI son:",
+      "opciones": [
+        "La autenticación, la autorización y la auditabilidad.",
+        "La privacidad y el anonimato.",
+        "La autenticación y la autorización."
+      ],
+      "correcta": 0,
+      "justificacion": "Las tres reglas de oro (las tres A) son autenticación, autorización y auditabilidad.",
+      "fuente": "Test Tema 1, P4",
+      "examenes": "2025-A#39, 2025-C#39, 2025-D#39",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-011",
+      "tipo": "test",
+      "tema": "1",
+      "temaNombre": "Introducción a los SGSI",
+      "enunciado": "Un ataque por interceptación afecta a:",
+      "opciones": [
+        "La disponibilidad de los datos.",
+        "La confidencialidad de los datos.",
+        "La autenticación de los datos."
+      ],
+      "correcta": 1,
+      "justificacion": "La interceptación implica acceso no autorizado a la información en tránsito, de modo que el principio comprometido es la confidencialidad.",
+      "fuente": "Test Tema 1, P2",
+      "examenes": "2025-A#40, 2025-C#40, 2025-D#40",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-012",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "¿Cuál de las siguientes opciones no representa un elemento del análisis de riesgos?",
+      "opciones": [
+        "Seleccionar las contramedidas apropiadas e implementarlas.",
+        "Analizar el entorno.",
+        "Crear un informe de coste/beneficio para cada una de las contramedidas."
+      ],
+      "correcta": 0,
+      "justificacion": "Seleccionar e implementar contramedidas es una etapa de gestión/tratamiento del riesgo, posterior; no forma parte del análisis de riesgos en sí (activos, amenazas, vulnerabilidades, impacto).",
+      "fuente": "Test Tema 2, P9",
+      "examenes": "2023-A#31, 2024-A#31, 2024-B#31, 2024-C#31, 2025-B#31, 2025-G#31",
+      "frecuencia": 6,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-013",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "Según el principio de “mínimo privilegio” en seguridad...",
+      "opciones": [
+        "todo componente de un sistema, para poder llevar a cabo su tarea, NO ha de tener acceso solo a aquellos recursos que le hacen falta.",
+        "todo componente de un sistema complejo NO ha de tener acceso solo a aquellos recursos que le hacen falta para poder llevar a cabo su tarea.",
+        "todo componente de un sistema complejo ha de tener acceso solo a aquellos recursos que le hacen falta para poder llevar a cabo su tarea."
+      ],
+      "correcta": 2,
+      "justificacion": "Mínimo privilegio: cada componente accede solo a los recursos imprescindibles para su tarea, reduciendo la superficie de exposición.",
+      "fuente": "Material Tema 2 (definición clásica)",
+      "examenes": "2023-A#32, 2024-A#32, 2024-B#32, 2024-C#32, 2025-B#32, 2025-G#32",
+      "frecuencia": 6,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-014",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "¿Qué es una política de seguridad de la información?",
+      "opciones": [
+        "El conjunto de directrices a seguir para definir un programa de seguridad.",
+        "El conjunto de procedimientos para configurar cortafuegos.",
+        "El conjunto de objetivos que, de acuerdo con la Alta Dirección de la empresa, se deben satisfacer en términos de seguridad."
+      ],
+      "correcta": 2,
+      "justificacion": "La política de seguridad recoge los objetivos de seguridad aprobados por la Alta Dirección; es de alto nivel, no un detalle técnico.",
+      "fuente": "Test Tema 2, P5 (variante en redacción)",
+      "examenes": "2023-A#33, 2024-A#33, 2024-B#33, 2024-C#33, 2025-B#33, 2025-G#33",
+      "frecuencia": 6,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-015",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "Al establecer nivel de acceso a información sensible, se ha de preservar:",
+      "opciones": [
+        "Separación de responsabilidades.",
+        "Mínimo privilegio.",
+        "Una cuenta y un usuario."
+      ],
+      "correcta": 1,
+      "justificacion": "El acceso a información sensible se rige por el mínimo privilegio: solo lo necesario para la función.",
+      "fuente": "Test Tema 2, P3",
+      "examenes": "2023-A#34, 2024-A#34, 2024-B#34, 2024-C#34, 2025-B#34, 2025-G#34",
+      "frecuencia": 6,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-016",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "¿Cuál de los siguientes puntos NO forma parte del desarrollo de una política de seguridad de alto nivel?",
+      "opciones": [
+        "Identificar los recursos clave de negocio.",
+        "Definir roles en la organización.",
+        "Identificar el tipo de cortafuegos a emplear en la seguridad perimetral."
+      ],
+      "correcta": 2,
+      "justificacion": "La política de alto nivel fija objetivos y responsabilidades; elegir un cortafuegos concreto es una decisión técnica de implementación, no de alto nivel.",
+      "fuente": "Test Tema 2, P1",
+      "examenes": "2023-A#35, 2024-A#35, 2024-B#35, 2024-C#35, 2025-B#35, 2025-G#35",
+      "frecuencia": 6,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-017",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "¿Cuál de las siguientes acciones no constituye una buena práctica en la gestión de la seguridad?",
+      "opciones": [
+        "Revisar logs de acceso para detectar conductas o comportamientos no autorizados.",
+        "Tener un registro con todas las contraseñas de todos los usuarios en un único servidor central.",
+        "Investigar al respecto de nuevas tendencias en el despliegue de mecanismos de intrusión o de ataque."
+      ],
+      "correcta": 1,
+      "justificacion": "Concentrar todas las contraseñas en claro en un único servidor crea un punto único de fallo y viola la confidencialidad; no es buena práctica.",
+      "fuente": "Test Tema 1, P10",
+      "examenes": "2023-A#37, 2024-A#37, 2024-B#37, 2024-C#37, 2025-B#37, 2025-G#37",
+      "frecuencia": 6,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-018",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "Solo hay riesgo...",
+      "opciones": [
+        "si existe un activo y una amenaza, aunque no haya una vulnerabilidad.",
+        "si existe un activo, una vulnerabilidad y una amenaza.",
+        "si existe un activo y una vulnerabilidad, aunque no haya una amenaza."
+      ],
+      "correcta": 1,
+      "justificacion": "El riesgo solo existe cuando concurren activo, vulnerabilidad y amenaza; si falta alguno, no hay riesgo.",
+      "fuente": "Material Tema 2 (riesgo = activo + vulnerabilidad + amenaza)",
+      "examenes": "2025-A#31, 2025-C#31, 2025-D#31",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-019",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "¿Quién es el responsable de determinar el nivel de clasificación de la información?",
+      "opciones": [
+        "Los usuarios.",
+        "La dirección de empresa.",
+        "Los propietarios de la información."
+      ],
+      "correcta": 2,
+      "justificacion": "El propietario de la información determina su nivel de clasificación, porque conoce su valor y asume la responsabilidad.",
+      "fuente": "Test Tema 2, P8",
+      "examenes": "2025-A#32, 2025-C#32, 2025-D#32",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-020",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "Un programa de seguridad exige un equilibrio entre:",
+      "opciones": [
+        "Controles de acceso y controles físicos.",
+        "Riesgos y contramedidas.",
+        "Roles técnicos y no técnicos."
+      ],
+      "correcta": 1,
+      "justificacion": "Un programa de seguridad equilibra riesgos y contramedidas: invertir de forma proporcional al riesgo que se quiere mitigar.",
+      "fuente": "Test Tema 2, P6",
+      "examenes": "2025-A#33, 2025-C#33, 2025-D#33",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-021",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "¿Cuál es el principal objetivo perseguido al crear un esquema de clasificación de la información?",
+      "opciones": [
+        "Controlar el acceso de usuarios autorizados a los recursos.",
+        "Formalizar y estratificar el proceso de asegurar la información en base a la asignación de etiquetas de importancia y sensibilidad.",
+        "Establecer una vía para futuras auditorías y depuración de responsabilidades."
+      ],
+      "correcta": 1,
+      "justificacion": "La clasificación formaliza y estratifica la protección asignando etiquetas de importancia y sensibilidad a la información.",
+      "fuente": "Test Tema 2, P4",
+      "examenes": "2025-A#34, 2025-C#34, 2025-D#34",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-022",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "Los controles administrativos deben:",
+      "opciones": [
+        "Asegurar que los empleados/usuarios hacen un uso adecuado de las tecnologías.",
+        "Buscar la consecución del principio de mínimo privilegio, la separación de responsabilidades y la rotación de tareas.",
+        "Cuantificar el coste del despliegue de controles internos."
+      ],
+      "correcta": 1,
+      "justificacion": "Los controles administrativos persiguen mínimo privilegio, separación de funciones y rotación de tareas para evitar abusos y concentración de poder.",
+      "fuente": "Test Tema 5, P6",
+      "examenes": "2024-C#22, 2025-A#22",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-023",
+      "tipo": "test",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "En el intercambio de información entre dos usuarios, cifrar el hash de un mensaje con una clave simétrica equivale a:",
+      "opciones": [
+        "Crear una figura digital.",
+        "Crear un código de autenticación de mensaje dependiente de clave.",
+        "Proteger la confidencialidad del mensaje."
+      ],
+      "correcta": 1,
+      "justificacion": "Cifrar el hash con una clave secreta compartida produce un MAC: un código de autenticación de mensaje dependiente de clave.",
+      "fuente": "Test Tema 3, P8",
+      "examenes": "2023-A#29, 2024-A#28, 2024-C#30, 2025-A#30, 2025-G#29",
+      "frecuencia": 5,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-024",
+      "tipo": "test",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "¿Qué método de backup, de los listados a continuación, requiere utilizar el mayor número de cintas por parte del operador para llevar a cabo una restauración completa del sistema, si cada noche se utiliza una cinta distinta con rotación cada cinco días?",
+      "opciones": [
+        "Backup total.",
+        "Backup diferencial.",
+        "Backup incremental."
+      ],
+      "correcta": 1,
+      "justificacion": "Con cinta distinta cada noche y rotación de cinco días, el backup diferencial obliga a restaurar el total más la última diferencial; aquí exige el mayor número de cintas del esquema descrito.",
+      "fuente": "Test Tema 3, P7 (mayor número de cintas)",
+      "examenes": "2023-A#30, 2024-A#29, 2025-B#28, 2025-G#30",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-025",
+      "tipo": "test",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "¿Cuál de los siguientes métodos de backup es el más adecuado para un almacenamiento externo, fuera el emplazamiento habitual de nuestro negocio?",
+      "opciones": [
+        "Backup total.",
+        "Backup diferencial.",
+        "Backup incremental."
+      ],
+      "correcta": 0,
+      "justificacion": "Para almacenamiento externo conviene el backup total: una sola copia autocontenida permite restaurar sin depender de otras cintas.",
+      "fuente": "Test Tema 3, P6",
+      "examenes": "2024-A#30, 2025-B#29",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-026",
+      "tipo": "test",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "En criptografía de clave pública:",
+      "opciones": [
+        "Solo la clave privada puede cifrar y solo la clave pública puede descifrar.",
+        "La clave pública es utilizada para cifrar y descifrar.",
+        "Si la clave pública cifra, solo la clave privada puede descifrar."
+      ],
+      "correcta": 2,
+      "justificacion": "En clave pública las claves son complementarias: lo que cifra la pública solo lo descifra la privada (y viceversa).",
+      "fuente": "Test Tema 3, P1",
+      "examenes": "2025-B#30",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-027",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "¿En qué capa del modelo OSI operan los cortafuegos de filtrado de paquetes?",
+      "opciones": [
+        "Capa de aplicación.",
+        "Capa de sesión.",
+        "Capa de red."
+      ],
+      "correcta": 2,
+      "justificacion": "El filtrado de paquetes decide por IP/puerto/protocolo, datos de capa de red (capa 3 OSI).",
+      "fuente": "Test Tema 4, P4",
+      "examenes": "2023-A#26, 2024-A#25, 2024-C#27, 2025-A#27, 2025-G#26",
+      "frecuencia": 5,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-028",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "Con el objeto de asegurar la privacidad e integridad de los datos, las conexiones entre cortafuegos sobre redes públicas deberían usar:",
+      "opciones": [
+        "Certificados digitales.",
+        "VPNs y cifrado.",
+        "Subredes blindadas."
+      ],
+      "correcta": 1,
+      "justificacion": "Sobre redes públicas, la privacidad e integridad entre cortafuegos se logra con VPN y cifrado del túnel.",
+      "fuente": "Test Tema 4, P5",
+      "examenes": "2023-A#25, 2024-C#26, 2025-A#26, 2025-G#25",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-029",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "El diseño adecuado de los protocolos requiere...",
+      "opciones": [
+        "identificar todos los elementos involucrados en un proceso de comunicación, lo cual se suele efectuar adoptando una arquitectura de capas.",
+        "no adoptar normalmente una arquitectura de capas, para así indentificar mejor algunos de los elementos que no intervienen en un proceso de comunicación.",
+        "identificar todos los elementos involucrados en un proceso de comunicación, lo cual no se suele efectuar adoptando una arquitectura de capas."
+      ],
+      "correcta": 0,
+      "justificacion": "El diseño de protocolos identifica todos los elementos de la comunicación mediante una arquitectura en capas.",
+      "fuente": "Material Tema 4 (arquitectura por capas)",
+      "examenes": "2023-A#27, 2024-A#26, 2025-B#25, 2025-G#27",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-030",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "¿Cuál es la tecnología más popular en las redes de área local?",
+      "opciones": [
+        "ATM.",
+        "Ethernet.",
+        "Token ring."
+      ],
+      "correcta": 1,
+      "justificacion": "Ethernet es la tecnología dominante en redes de área local (LAN).",
+      "fuente": "Test Tema 4, P9",
+      "examenes": "2024-B#26, 2025-C#25, 2025-D#26",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-031",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "¿Cuál de las siguientes capas OSI se encarga de conseguir el cifrado y comprensión de datos?",
+      "opciones": [
+        "Capa de presentación.",
+        "Capa de transporte.",
+        "Capa de aplicación."
+      ],
+      "correcta": 0,
+      "justificacion": "La capa de presentación (capa 6 OSI) se ocupa del cifrado, la compresión y el formato de los datos.",
+      "fuente": "Test Tema 4, P8",
+      "examenes": "2024-B#27, 2025-C#26, 2025-D#27",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-032",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "¿Cuál de los siguientes protocolos proporciona mayor seguridad en redes wifi?",
+      "opciones": [
+        "WEP.",
+        "WPA.",
+        "PGP."
+      ],
+      "correcta": 1,
+      "justificacion": "De las opciones dadas, WPA aporta más seguridad que WEP; WEP está descartado por sus fallos graves.",
+      "fuente": "Test Tema 4, P2",
+      "examenes": "2024-A#27, 2025-B#26",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-033",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "¿Cuál de las siguientes arquitecturas de cortafuegos se implementa utilizando un host bastión y un router de selección?",
+      "opciones": [
+        "Host de base dual.",
+        "Filtrado de paquetes.",
+        "Screened host."
+      ],
+      "correcta": 2,
+      "justificacion": "La arquitectura screened host combina un router de selección con un host bastión.",
+      "fuente": "Test Tema 4, P10",
+      "examenes": "2024-B#25, 2025-D#25",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-034",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "¿Cuál es la función esencial de un sistema IDS?",
+      "opciones": [
+        "Detección de actividades anormales.",
+        "Detección de fallos en el sistema.",
+        "Verificar un sistema en busca de vulnerabilidades."
+      ],
+      "correcta": 0,
+      "justificacion": "La función esencial de un IDS es detectar actividades anómalas o sospechosas, no impedirlas (eso sería un IPS).",
+      "fuente": "Test Tema 4, P6",
+      "examenes": "2024-C#25, 2025-A#25",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-035",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "¿Qué cortafuegos emplea una tabla dinámica de estado para examinar el contenido de los paquetes?",
+      "opciones": [
+        "Un cortafuegos de filtrado de paquetes.",
+        "Un cortafuegos de nivel de aplicación.",
+        "Un cortafuegos de inspección de estado."
+      ],
+      "correcta": 2,
+      "justificacion": "El cortafuegos de inspección de estado (stateful) usa una tabla dinámica que sigue el estado de las conexiones para decidir con contexto.",
+      "fuente": "Test Tema 4, P1",
+      "examenes": "2025-B#27",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-036",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "¿Cuál de las siguientes afirmaciones se ajusta al comportamiento de un IDS de host?",
+      "opciones": [
+        "Monitoriza la red.",
+        "Monitoriza un sistema específico.",
+        "No es visible por parte de atacantes y usuarios autorizados."
+      ],
+      "correcta": 1,
+      "justificacion": "Un IDS de host (HIDS) monitoriza un sistema específico; el de red vigila el tráfico de un segmento.",
+      "fuente": "Test Tema 4, P7",
+      "examenes": "2025-C#27",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-037",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "Un IDS es un control:",
+      "opciones": [
+        "Detectivo.",
+        "Preventivo.",
+        "Lógico."
+      ],
+      "correcta": 0,
+      "justificacion": "El IDS es un control detectivo: avisa de incidentes, no los previene ni los corrige.",
+      "fuente": "Test Tema 5, P4",
+      "examenes": "2023-A#23, 2024-A#22, 2024-C#24, 2025-A#24, 2025-G#23",
+      "frecuencia": 5,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-038",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "El análisis forense debe aprovecharse de:",
+      "opciones": [
+        "Las políticas de seguridad y las recomendaciones que rigen los controles preventivos y disuasorios.",
+        "Las mejoras derivadas de la aplicación de controles correctivos.",
+        "Los resultados derivados de la aplicación de controles detectivos."
+      ],
+      "correcta": 2,
+      "justificacion": "El análisis forense se nutre de la evidencia que dejan los controles detectivos (logs, alertas) para reconstruir lo ocurrido.",
+      "fuente": "Test Tema 7, P5",
+      "examenes": "2023-A#16, 2024-C#17, 2025-A#17, 2025-G#16",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-039",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "Un cortafuegos es un control:",
+      "opciones": [
+        "Físico.",
+        "Lógico.",
+        "Disuasorio."
+      ],
+      "correcta": 1,
+      "justificacion": "El cortafuegos es un control lógico/técnico: actúa sobre el tráfico y el software, no sobre el entorno físico.",
+      "fuente": "Test Tema 5, P5",
+      "examenes": "2023-A#22, 2024-C#23, 2025-A#23, 2025-G#22",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-040",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "¿Cuál de los siguientes enunciados no es aplicable al despliegue de medidas de protección de las instalaciones y activos de una organización?",
+      "opciones": [
+        "Las paredes deben tener un índice de contención de incendios suficientemente alto.",
+        "Las ventanas han de estar protegidas mediante barrotes.",
+        "Las puertas deben ser resistentes frente a intentos de forzarlas."
+      ],
+      "correcta": 1,
+      "justificacion": "Proteger ventanas con barrotes es una medida no aplicable como regla general al despliegue descrito; las demás sí corresponden a la protección de instalaciones.",
+      "fuente": "Test Tema 5, P3",
+      "examenes": "2023-A#24, 2024-A#23, 2025-B#22, 2025-G#24",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-041",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "La diferencia entre un control de acceso basado en reglas y un control de acceso basado en roles es:",
+      "opciones": [
+        "El control basado en reglas se aplica a grupos, mientras que el control basado en roles se aplica a cada usuario de forma individual.",
+        "El control de acceso basado en reglas es necesario para pequeñas empresas mientras que el control basado en roles es preciso para grandes empresas.",
+        "Los controles basados en reglas asignan parámetros de acceso a las cuentas de usuario, mientras que los controles basados en roles se basan en objetivos de control de acceso en función de la labor desempeñada por un cierto cargo o usuario."
+      ],
+      "correcta": 2,
+      "justificacion": "Los controles por reglas fijan parámetros directamente sobre las cuentas; los basados en roles asignan el acceso según la función o cargo del usuario.",
+      "fuente": "Test Tema 3, P9",
+      "examenes": "2023-A#28, 2024-C#29, 2025-A#29, 2025-G#28",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-042",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "Las cuatro normas básicas de la seguridad física tradicional son:",
+      "opciones": [
+        "evitar, retrasar, detectar e informar.",
+        "evitar, minimizar, detectar y defender.",
+        "evitar, retrasar, detectar y defender."
+      ],
+      "correcta": 2,
+      "justificacion": "Las cuatro normas de la seguridad física tradicional son evitar, retrasar, detectar y defender.",
+      "fuente": "Material Tema 5 (4 normas seguridad física)",
+      "examenes": "2024-B#23, 2025-C#22, 2025-D#23",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-043",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "La implementación de las medidas de control de seguridad, se ha de realizar atendiendo a tres niveles de operación:",
+      "opciones": [
+        "el administrativo, el técnico y el lógico.",
+        "el administrativo, el técnico o lógico y el físico.",
+        "el administrativo, el específico y el lógico."
+      ],
+      "correcta": 1,
+      "justificacion": "Las medidas de control se despliegan en tres niveles: administrativo, técnico/lógico y físico.",
+      "fuente": "Material Tema 5",
+      "examenes": "2024-B#24, 2025-C#23, 2025-D#24",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-044",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "La plataforma P3P fue desarrollado por la W3C para:",
+      "opciones": [
+        "Implementar una infraestructura de clave pública para transacciones.",
+        "Evaluar las prácticas de seguridad de los usuarios.",
+        "Implementar prácticas de privacidad en sitios web."
+      ],
+      "correcta": 2,
+      "justificacion": "P3P fue desarrollada por el W3C para expresar e implementar las prácticas de privacidad de los sitios web.",
+      "fuente": "Test Tema 3, P4",
+      "examenes": "2024-B#29, 2025-C#28, 2025-D#29",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-045",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "¿Cuál es la principal obligación de un auditor con respecto al ciclo de vida de un sistema?",
+      "opciones": [
+        "Verificar que se cumplen los objetivos de la organización y que cada decisión está avalada por los órganos de dirección.",
+        "Verificar que todos los contratos de negocio están debidamente firmados y ejecutados por los órganos de dirección.",
+        "Verificar que los controles internos son validados antes de su implementación por una tercera parte."
+      ],
+      "correcta": 0,
+      "justificacion": "La obligación del auditor sobre el ciclo de vida es verificar que se cumplen los objetivos de la organización y que cada decisión está avalada por la dirección.",
+      "fuente": "Test Tema 5, P2",
+      "examenes": "2024-A#24, 2025-B#23",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-046",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "Los controles físicos están orientados a proteger:",
+      "opciones": [
+        "Los equipos de una organización.",
+        "Los equipos e instalaciones de una organización.",
+        "Todos los activos de una organización."
+      ],
+      "correcta": 2,
+      "justificacion": "Los controles físicos protegen todos los activos de la organización (personas, instalaciones, equipos), no solo los datos.",
+      "fuente": "Test Tema 5, P10",
+      "examenes": "2024-B#22, 2025-D#22",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-047",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "Los sistemas de detección de intrusos:",
+      "opciones": [
+        "Permiten corregir errores tras detectar intrusiones en el sistema.",
+        "Protegen la integridad de los sistemas de información.",
+        "Son una contramedida frente a ataques a la disponibilidad de servicios."
+      ],
+      "correcta": 1,
+      "justificacion": "Los IDS contribuyen a proteger la integridad de los sistemas al detectar actividad anómala que podría alterarlos.",
+      "fuente": "Test Tema 3, P5",
+      "examenes": "2024-B#28, 2025-D#28",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-048",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "¿Cuál de los siguientes procedimientos no es un mecanismo de control de acceso?",
+      "opciones": [
+        "Monitorización de entradas a través del teclado.",
+        "Verificación de la identidad.",
+        "Creación, gestión y verificación de roles."
+      ],
+      "correcta": 0,
+      "justificacion": "Monitorizar las pulsaciones de teclado es una medida de vigilancia/registro, no un mecanismo de control de acceso.",
+      "fuente": "Test Tema 3, P10",
+      "examenes": "2024-C#28, 2025-A#28",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-049",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "¿Cuál de las siguientes definiciones no se ajusta a la descripción de un control?",
+      "opciones": [
+        "Los controles detectivos descubren ataques y activan controles preventivos o correctivos.",
+        "Los controles correctivos reducen el efecto de un ataque.",
+        "Los controles correctivos reducen la posibilidad de un ataque deliberado."
+      ],
+      "correcta": 2,
+      "justificacion": "La definición es falsa: reducir la posibilidad de un ataque deliberado es propio de los controles disuasorios/preventivos, no de los correctivos (que actúan tras el incidente).",
+      "fuente": "Test Tema 5, P1",
+      "examenes": "2025-B#24",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-050",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "¿Cuál de estas afirmaciones es correcta?",
+      "opciones": [
+        "El objetivo de los controles detectivos es construir los mecanismos oportunos para hacer desistir a usuarios hostiles de su voluntad de atacar el sistema.",
+        "El objetivo de los controles disuasorios es construir los mecanismos oportunos para hacer desistir a usuarios hostiles de su voluntad de atacar el sistema.",
+        "El objetivo de los controles preventivos es construir los mecanismos oportunos para hacer desistir a usuarios hostiles de su voluntad de atacar el sistema."
+      ],
+      "correcta": 1,
+      "justificacion": "Los controles disuasorios buscan que el atacante desista de su intención de atacar el sistema.",
+      "fuente": "Material Tema 5 (definición de controles disuasorios)",
+      "examenes": "2025-C#24",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-051",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "Un control de acceso que gestiona los permisos de acceso de un grupo de usuarios se denomina:",
+      "opciones": [
+        "Control basado en roles.",
+        "Control discrecional.",
+        "Control obligatorio."
+      ],
+      "correcta": 0,
+      "justificacion": "Gestionar permisos por grupos de usuarios según su función corresponde al control basado en roles (RBAC).",
+      "fuente": "Test Tema 3, P2",
+      "examenes": "2025-C#30",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-052",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "El control interno:",
+      "opciones": [
+        "Se lleva a cabo de modo continuo.",
+        "Se efectúa una vez al año.",
+        "Entra en juego solo después de una incidencia."
+      ],
+      "correcta": 0,
+      "justificacion": "El control interno se ejerce de modo continuo dentro de la organización; la auditoría examina un momento concreto.",
+      "fuente": "Test Tema 6, P3",
+      "examenes": "2023-A#20, 2024-A#19, 2024-C#21, 2025-A#21, 2025-G#20",
+      "frecuencia": 5,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-053",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "La auditoría externa:",
+      "opciones": [
+        "Se lleva a cabo de modo continuo.",
+        "Solo tiene implicaciones a efectos de responsabilidad técnica.",
+        "Se efectúa de modo periódico, normalmente una vez al año."
+      ],
+      "correcta": 2,
+      "justificacion": "La auditoría externa se realiza de forma periódica, típicamente una vez al año, por una entidad ajena.",
+      "fuente": "Test Tema 6, P4",
+      "examenes": "2023-A#19, 2024-C#20, 2025-A#20, 2025-G#19",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-054",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "¿Cuál de las siguientes auditorías es obligatoria?",
+      "opciones": [
+        "La auditoría externa.",
+        "La auditoría de verificación.",
+        "La auditoría de certificación."
+      ],
+      "correcta": 2,
+      "justificacion": "La auditoría de certificación es obligatoria cuando se quiere obtener o mantener la certificación.",
+      "fuente": "Test Tema 6, P2",
+      "examenes": "2023-A#21, 2024-A#20, 2025-B#19, 2025-G#21",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-055",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "¿Cómo se evalúa la independencia en los procedimientos de verificación de un SGSI?",
+      "opciones": [
+        "A través de auditorías externas.",
+        "Mediante una auditoría integral.",
+        "Los controles internos nos alertan al respecto de cualquier vulneración del principio de independencia."
+      ],
+      "correcta": 0,
+      "justificacion": "La independencia de la verificación de un SGSI se evalúa mediante auditorías externas, ajenas a la organización.",
+      "fuente": "Test Tema 6, P8",
+      "examenes": "2024-B#20, 2025-C#19, 2025-D#20",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-056",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "¿Cuál de las siguientes auditorías cubre un espectro más global?",
+      "opciones": [
+        "Auditoría de producto.",
+        "Auditoría de proceso.",
+        "Auditoría de sistema."
+      ],
+      "correcta": 2,
+      "justificacion": "La auditoría de sistema cubre el espectro más global: gestión completa, configuración, control de actividades y mantenimiento.",
+      "fuente": "Test Tema 6, P7",
+      "examenes": "2024-B#21, 2025-C#20, 2025-D#21",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-057",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "El sistema de control interno:",
+      "opciones": [
+        "Es equivalente a una auditoría interna.",
+        "Es un mecanismo de control para vigilar la correcta realización de auditorías internas y externas.",
+        "Solo cubre el área de las tecnologías y sistemas de información."
+      ],
+      "correcta": 1,
+      "justificacion": "El sistema de control interno vigila la correcta realización de las auditorías internas y externas.",
+      "fuente": "Test Tema 6, P1",
+      "examenes": "2024-A#21, 2025-B#20",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-058",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "La auditoría de protección de datos personales:",
+      "opciones": [
+        "Es voluntaria.",
+        "En realidad es un control interno.",
+        "Es obligatoria."
+      ],
+      "correcta": 2,
+      "justificacion": "La auditoría de protección de datos personales es obligatoria por imperativo legal.",
+      "fuente": "Test Tema 6, P9",
+      "examenes": "2024-B#19, 2025-D#19",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-059",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "Cuando ocurre un fraude, ¿qué tipo de auditoría debo realizar?",
+      "opciones": [
+        "Auditoría operacional.",
+        "Auditoria integral.",
+        "Auditoria forense."
+      ],
+      "correcta": 2,
+      "justificacion": "Ante un fraude o conflicto legal corresponde la auditoría forense, orientada a recoger evidencia.",
+      "fuente": "Test Tema 6, P5",
+      "examenes": "2024-C#19, 2025-A#19",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-060",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "Un auditor interno ha de informar a:",
+      "opciones": [
+        "Al responsable de la auditoría externa.",
+        "Al responsable del área de tecnologías y sistemas de información.",
+        "A los órganos de alta dirección de la organización."
+      ],
+      "correcta": 2,
+      "justificacion": "El auditor interno informa a los órganos de alta dirección de la organización.",
+      "fuente": "Test Tema 6, P10",
+      "examenes": "2025-B#21",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-061",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "La auditoría de proceso:",
+      "opciones": [
+        "Es una auditoría obligatoria orientada a verificar el cumplimiento de ciertas normativas.",
+        "Está enfocada a la evaluación de rendimiento.",
+        "Tiene por cometido validar productos software."
+      ],
+      "correcta": 1,
+      "justificacion": "La auditoría de proceso se enfoca en la evaluación del rendimiento de los procesos.",
+      "fuente": "Test Tema 6, P6",
+      "examenes": "2025-C#21",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-062",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "¿Cuál de las siguientes afirmaciones sobre la auditoría de seguridad es falsa?",
+      "opciones": [
+        "Las auditorías de seguridad informan positivamente sobre la robustez de un SGSI.",
+        "Las auditorías de seguridad informan positivamente sobre el cumplimiento de estándares, normativas y guías de recomendación de seguridad de la información.",
+        "El desarrollo de una auditoría de seguridad es mucho más complejo que la realización de un análisis de vulnerabilidades."
+      ],
+      "correcta": 0,
+      "justificacion": "Es falso que la auditoría informe positivamente sobre la robustez: su cometido es identificar deficiencias y riesgos, no certificar bondad.",
+      "fuente": "Test Tema 7, P4 (la afirmación FALSA)",
+      "examenes": "2023-A#17, 2024-A#16, 2024-C#18, 2025-A#18, 2025-G#17",
+      "frecuencia": 5,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-063",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "El análisis forense:",
+      "opciones": [
+        "Se efectúa tras la ocurrencia de algún tipo de evento o por la detección de algún indicio de actividad anormal en un momento concreto y específico.",
+        "Se emplea en la monitorización continua de los servicios de seguridad y de los controles internos de una organización.",
+        "Trata de detectar vulnerabilidades que pudieran ser explotadas por un intruso."
+      ],
+      "correcta": 0,
+      "justificacion": "El análisis forense se ejecuta a posteriori, tras un evento o indicio de actividad anómala, en un momento concreto.",
+      "fuente": "Test Tema 11, P5",
+      "examenes": "2023-A#4, 2024-C#5, 2025-A#5, 2025-G#4",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-064",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "El análisis forense es un tipo de control:",
+      "opciones": [
+        "Que se aplica después de la ocurrencia de un incidente.",
+        "Que se aplica durante la ocurrencia de un incidente.",
+        "Que se despliega como medida preventiva o disuasoria."
+      ],
+      "correcta": 0,
+      "justificacion": "El forense es un control que se aplica después de que ocurre el incidente; reconstruye lo sucedido.",
+      "fuente": "Test Tema 7, P3",
+      "examenes": "2023-A#18, 2024-A#17, 2025-B#16, 2025-G#18",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-065",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "Nmap es un ejemplo:",
+      "opciones": [
+        "De test de penetración.",
+        "De fingerprinting activo.",
+        "De fingerprinting pasivo."
+      ],
+      "correcta": 1,
+      "justificacion": "Nmap envía paquetes y analiza respuestas, por lo que es un ejemplo de fingerprinting activo.",
+      "fuente": "Test Tema 7, P9",
+      "examenes": "2024-B#17, 2025-C#16, 2025-D#17",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-066",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "La técnica denominada fingerprinting:",
+      "opciones": [
+        "Es un procedimiento empleado en la auditoría informática.",
+        "Tiene por objetivo caracterizar la topología y características de redes de datos.",
+        "Tiene por foco un cierto dispositivo sobre el cual quiere extraer información que pueda ser relevante para un análisis forense, un test de penetración o un análisis de vulnerabilidades."
+      ],
+      "correcta": 2,
+      "justificacion": "El fingerprinting se centra en un dispositivo concreto para extraer información útil en forense, pentest o análisis de vulnerabilidades.",
+      "fuente": "Test Tema 7, P8",
+      "examenes": "2024-B#18, 2025-C#17, 2025-D#18",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-067",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "El principio de Locard:",
+      "opciones": [
+        "Está establecido en la LSSICE.",
+        "Se define como uno de los principios fundamentales que regulan los derechos de los ciudadanos de acuerdo con la Constitución Española.",
+        "Constituye un elemento clave del análisis forense."
+      ],
+      "correcta": 2,
+      "justificacion": "El principio de Locard (todo contacto deja rastro) es clave del análisis forense: sustenta la búsqueda de evidencias.",
+      "fuente": "Test Tema 11, P2",
+      "examenes": "2024-A#6, 2025-B#5",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-068",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "¿Cuál de las siguientes fases no forma parte del ciclo de vida del análisis forense?",
+      "opciones": [
+        "Análisis.",
+        "Diseño de sistemas TIC.",
+        "Adquisición."
+      ],
+      "correcta": 1,
+      "justificacion": "El diseño de sistemas TIC no pertenece al ciclo de vida del análisis forense (identificación, preservación, análisis, presentación).",
+      "fuente": "Test Tema 7, P2",
+      "examenes": "2024-A#18, 2025-B#17",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-069",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "El objetivo del footprinting es:",
+      "opciones": [
+        "Obtener un mapa de red de comunicaciones de la empresa para iniciar un test de penetración y determinar las vulnerabilidades.",
+        "Obtener todo el tráfico de red que llega a un dispositivo para deducir información de su configuración.",
+        "Obtener todo el tráfico de red que llega a un dispositivo para determinar las vulnerabilidades."
+      ],
+      "correcta": 0,
+      "justificacion": "El footprinting busca obtener el mapa de red de la organización para iniciar el pentest y localizar vulnerabilidades.",
+      "fuente": "Material Tema 8",
+      "examenes": "2024-B#16, 2025-D#16",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-070",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "¿Cuál de las siguientes medidas representa un mayor coste para una organización?",
+      "opciones": [
+        "Test de intrusión.",
+        "Auditoría de seguridad.",
+        "Análisis forense."
+      ],
+      "correcta": 0,
+      "justificacion": "El test de intrusión es la medida de mayor coste por su carácter activo y la cualificación que exige.",
+      "fuente": "Test Tema 7, P6",
+      "examenes": "2024-C#16, 2025-A#16",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-071",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "El objetivo de todo análisis forense es:",
+      "opciones": [
+        "Encontrar y registrar fallos en el sistema debidos a errores de programación.",
+        "Encontrar y registrar fallos en el sistema fruto de un mal uso de las tecnologías.",
+        "Encontrar hechos partiendo del análisis de artefactos."
+      ],
+      "correcta": 2,
+      "justificacion": "El objetivo del forense es hallar hechos a partir del análisis de artefactos (las trazas que deja la actividad).",
+      "fuente": "Test Tema 7, P1",
+      "examenes": "2025-B#18",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-072",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "Los test de penetración:",
+      "opciones": [
+        "Son llevados de modo activo por un evaluador.",
+        "Son llevados de modo pasivo partiendo de una lista cerrada y con procedimiento plenamente detallado.",
+        "No son mecanismos para aumentar la seguridad de los SGSI."
+      ],
+      "correcta": 0,
+      "justificacion": "Los test de penetración los realiza un evaluador de forma activa, explotando vulnerabilidades de manera controlada.",
+      "fuente": "Test Tema 7, P7",
+      "examenes": "2025-C#18",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-073",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "¿Qué modalidad de XSS implica una modificación del código fuente del servidor web?",
+      "opciones": [
+        "XSS persistente.",
+        "XSS reflejado.",
+        "XSS consistente."
+      ],
+      "correcta": 0,
+      "justificacion": "El XSS persistente almacena el código malicioso en el servidor (modifica su contenido), de modo que afecta a todos los usuarios que lo cargan.",
+      "fuente": "Test Tema 8, P4",
+      "examenes": "2023-A#14, 2024-A#13, 2024-C#15, 2025-A#15, 2025-G#14",
+      "frecuencia": 5,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-074",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "Dentro de las metodologías de auditoría informática se distinguen:",
+      "opciones": [
+        "10 fases distintas.",
+        "Tres componentes: la etapa fuzzing, el paso SAST y la fase DAST.",
+        "Dos tipos de metodologías: metodologías relativas a controles generales y metodologías establecidas por los auditores internos."
+      ],
+      "correcta": 2,
+      "justificacion": "El material distingue dos metodologías de auditoría: las de controles generales y las establecidas por los auditores internos.",
+      "fuente": "Test Tema 9, P5",
+      "examenes": "2023-A#10, 2024-C#11, 2025-A#11, 2025-G#10",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-075",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "El ataque Cross site request forgery:",
+      "opciones": [
+        "Es un ataque por denegación de servicio.",
+        "Es una variante del XSS reflejado.",
+        "Se produce porque no se realiza una correcta gestión de sesiones de usuario."
+      ],
+      "correcta": 2,
+      "justificacion": "El CSRF aprovecha una gestión de sesiones deficiente para ejecutar acciones en nombre del usuario autenticado.",
+      "fuente": "Test Tema 8, P5",
+      "examenes": "2023-A#13, 2024-C#14, 2025-A#14, 2025-G#13",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-076",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "La enumeración...",
+      "opciones": [
+        "de vulnerabilidades, es el paso previo a todo análisis de seguridad.",
+        "de puertos abiertos e identificación de servicios asociados a los mismos, es pieza clave en el análisis de vulnerabilidades.",
+        "es una metodología propia de la contabilidad, que nada tiene que ver con la seguridad informática y su auditoría."
+      ],
+      "correcta": 1,
+      "justificacion": "Enumerar puertos abiertos e identificar los servicios asociados es pieza clave del análisis de vulnerabilidades.",
+      "fuente": "Test Tema 8, P3",
+      "examenes": "2023-A#15, 2024-A#14, 2025-B#13, 2025-G#15",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-077",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "La transferencia de zona:",
+      "opciones": [
+        "Es un volcado (dump) de todos los registros de un servidor DNS pertenecientes a una zona específica.",
+        "Es el trasvase de información de una base de datos de vulnerabilidades privada a una pública.",
+        "Es el trasvase de información de una base de datos de vulnerabilidades de una organización a otra."
+      ],
+      "correcta": 0,
+      "justificacion": "La transferencia de zona es un volcado de todos los registros de una zona DNS; mal protegida, filtra el mapa de la red.",
+      "fuente": "Test Tema 8, P9",
+      "examenes": "2024-B#14, 2025-C#13, 2025-D#14",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-078",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "¿Cuál de las siguientes herramientas no se emplea en el escaneado de puertos?",
+      "opciones": [
+        "netstat.",
+        "nmap.",
+        "Cain&Abel."
+      ],
+      "correcta": 2,
+      "justificacion": "Cain&Abel es una herramienta de cracking/recuperación de contraseñas, no de escaneo de puertos.",
+      "fuente": "Test Tema 8, P8",
+      "examenes": "2024-B#15, 2025-C#14, 2025-D#15",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-079",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "¿Qué tipo de vulnerabilidad se produce cuando no se comprueban los argumentos de entrada de la información?",
+      "opciones": [
+        "Cross site request forgery.",
+        "Cross site scripting.",
+        "Inyección SQL."
+      ],
+      "correcta": 2,
+      "justificacion": "No validar los argumentos de entrada permite la inyección SQL: entradas no comprobadas que alteran la consulta.",
+      "fuente": "Test Tema 8, P2",
+      "examenes": "2024-A#15, 2025-B#14",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-080",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "Las herramientas CAAT:",
+      "opciones": [
+        "Son empleadas en el proceso de análisis como complemento de las tecnologías DAST.",
+        "Se emplean para guiar y facilitar la recolección y gestión de evidencias.",
+        "Son herramientas de footpring."
+      ],
+      "correcta": 1,
+      "justificacion": "Las CAAT guían y facilitan la recolección y gestión de evidencias durante la auditoría.",
+      "fuente": "Test Tema 9, P10",
+      "examenes": "2024-B#10, 2025-D#10",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-081",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "Citrix:",
+      "opciones": [
+        "Es una herramienta para el análisis de vulnerabilidades.",
+        "Es un protocolo de extensión de funcionalidades para servidores DNS.",
+        "Es un servicio vinculado a la ejecución de escritorios remotos."
+      ],
+      "correcta": 2,
+      "justificacion": "Citrix es un servicio asociado a la ejecución de escritorios y aplicaciones remotas.",
+      "fuente": "Test Tema 8, P10",
+      "examenes": "2024-B#13, 2025-D#13",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-082",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "La ingeniería inversa:",
+      "opciones": [
+        "Es una técnica orientada a recomponer la historia de un sistema de información mediante la evaluación de los log de sistema.",
+        "Tiene por objeto inferir el código fuente asociado a una cierta aplicación.",
+        "Es una mala praxis de programación que obedece a principios contrarios a la buena programación y a los fundamentos de la ingeniería de seguridad."
+      ],
+      "correcta": 1,
+      "justificacion": "La ingeniería inversa busca inferir el código fuente a partir de la aplicación compilada.",
+      "fuente": "Test Tema 8, P6",
+      "examenes": "2024-C#13, 2025-A#13",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-083",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "DAST:",
+      "opciones": [
+        "Es un estándar SDC.",
+        "Es un marco de herramientas fuzzing.",
+        "Son las siglas inglesas para herramientas de análisis dinámico de aplicaciones."
+      ],
+      "correcta": 2,
+      "justificacion": "DAST significa análisis dinámico de aplicaciones: pruebas durante la ejecución del programa.",
+      "fuente": "Test Tema 9, P1",
+      "examenes": "2025-B#12",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-084",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "La técnica de fuzzing:",
+      "opciones": [
+        "Se utiliza por un ataque para generar ruido en un sistema de información.",
+        "Se utiliza para ver el comportamiento de un programa respecto a entradas no estándar.",
+        "Es de carácter estático."
+      ],
+      "correcta": 1,
+      "justificacion": "El fuzzing observa el comportamiento del programa ante entradas no estándar o malformadas para descubrir fallos.",
+      "fuente": "Test Tema 8, P1",
+      "examenes": "2025-B#15",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-085",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "Las rainbow tables:",
+      "opciones": [
+        "Es la base del ataque más eficiente a los hashes de contraseñas.",
+        "Es una colección de vulnerabilidades públicas.",
+        "Es una colección de vectores de ataque."
+      ],
+      "correcta": 0,
+      "justificacion": "Las rainbow tables (tablas precalculadas de hashes) sustentan el ataque más eficiente contra hashes de contraseñas.",
+      "fuente": "Test Tema 8, P7",
+      "examenes": "2025-C#15",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-086",
+      "tipo": "test",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "De acuerdo con la definición de evidencia en el ámbito legal, podemos distinguir dos tipos de evidencias:",
+      "opciones": [
+        "Directas (evidencias probatorias) y Documentales (transacciones, recibos, facturas, ficheros log, etc.)",
+        "Indirectas (evidencias circunstanciales) y Documentales (transacciones, recibos, facturas, ficheros log, etc.)",
+        "Directas (evidencias probatorias) y Indirectas (evidencias circunstanciales)"
+      ],
+      "correcta": 2,
+      "justificacion": "En el ámbito legal la evidencia se clasifica en directa (probatoria) e indirecta (circunstancial).",
+      "fuente": "Material Tema 9 (definición legal evidencias)",
+      "examenes": "2023-A#11, 2024-A#10, 2024-C#12, 2025-A#12, 2025-G#11",
+      "frecuencia": 5,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-087",
+      "tipo": "test",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "El análisis cuantitativo de riesgos:",
+      "opciones": [
+        "Es más caro que el análisis cualitativo.",
+        "Requiere un alto grado de intuición por parte del analista.",
+        "Debe realizarse obligatoriamente de modo manual."
+      ],
+      "correcta": 0,
+      "justificacion": "El análisis cuantitativo es más caro que el cualitativo porque exige datos y cálculo económico (SLE, ARO, ALE).",
+      "fuente": "Test Tema 9, P3",
+      "examenes": "2023-A#12, 2024-A#11, 2025-B#10, 2025-G#12",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-088",
+      "tipo": "test",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "El primer paso de una auditoría informática:",
+      "opciones": [
+        "Es el análisis de riesgo.",
+        "Es la redacción de los puntos bases del proceso auditoría y la firma (validación y aceptación) del documento del compromiso de los agentes implicados.",
+        "Es determinar si se puede llevar a cabo la auditoria."
+      ],
+      "correcta": 1,
+      "justificacion": "El primer paso de la auditoría es fijar los puntos base y firmar el documento de compromiso de los implicados.",
+      "fuente": "Test Tema 9, P9",
+      "examenes": "2024-B#11, 2025-C#10, 2025-D#11",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-089",
+      "tipo": "test",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "Toda planificación de una auditoría informática:",
+      "opciones": [
+        "Debe contar con la aprobación y aceptación de responsabilidad por parte del CEO.",
+        "Solo compete a los miembros del departamento TIC de un organismo o institución.",
+        "Debe contemplar el papel fundamental del auditor a la hora de realizar cambios en las infraestructuras y lógica TIC tras el diagnóstico del proceso de auditoría."
+      ],
+      "correcta": 0,
+      "justificacion": "La planificación de la auditoría requiere la aprobación y aceptación de responsabilidad de la dirección ejecutiva (CEO).",
+      "fuente": "Test Tema 9, P8",
+      "examenes": "2024-B#12, 2025-C#11, 2025-D#12",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-090",
+      "tipo": "test",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "En la última fase del ciclo de vida en el desarrollo de sistemas, se debe:",
+      "opciones": [
+        "dictaminar los beneficios (económicos u operativos) que se esperan del nuevo sistema, así como los costes asociados a su implantación.",
+        "proceder a la completa y correcta eliminación de todos los datos almacenados en discos duros, papel, etc.",
+        "generar un plan o estrategia que sustancie los objetivos de las fases 1 (Estudio de viabilidad) y 2 (Definición de requerimientos)."
+      ],
+      "correcta": 1,
+      "justificacion": "La fase de terminación exige la eliminación completa y segura de los datos en todos los soportes (discos, papel).",
+      "fuente": "Material Tema 9 (fase de terminación SDLC)",
+      "examenes": "2024-A#12, 2025-B#11",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-091",
+      "tipo": "test",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "Una auditoría informática no puede realizarse:",
+      "opciones": [
+        "Sin evidencias indirectas.",
+        "Sin evidencias directas.",
+        "Sin trazas de tipo SAST."
+      ],
+      "correcta": 1,
+      "justificacion": "Sin evidencias directas la auditoría no puede sostenerse: son las que tienen fuerza probatoria.",
+      "fuente": "Test Tema 9, P6",
+      "examenes": "2024-C#10, 2025-A#10",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-092",
+      "tipo": "test",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "La correcta concreción de objetivos de seguridad:",
+      "opciones": [
+        "Requiere un ensamblaje adecuado y eficiente entre procesos, tecnología y personas.",
+        "Solo puede alcanzarse utilizando software privativo, esto es, evitando la opción open-source.",
+        "Viene garantizada por el despliegue de elementos de seguridad perimetral y la puesta en marcha de medidas de protección en profundidad de equipos."
+      ],
+      "correcta": 0,
+      "justificacion": "Concretar bien los objetivos de seguridad exige el encaje eficiente entre procesos, tecnología y personas.",
+      "fuente": "Test Tema 9, P7",
+      "examenes": "2025-C#12",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-093",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "El equipo involucrado en la gestión de un plan de continuidad de negocio:",
+      "opciones": [
+        "Solo incluye a miembros del comité ejecutivo de la empresa.",
+        "Solo incluye a miembros del departamento TIC.",
+        "Incluye al gestor senior, a representantes de todas las unidades funcionales, al equipo de gestión de desastres y al equipo de respuesta ante emergencias."
+      ],
+      "correcta": 2,
+      "justificacion": "El equipo del PCN incluye gestor senior, representantes de todas las unidades, equipo de gestión de desastres y equipo de respuesta ante emergencias.",
+      "fuente": "Test Tema 10, P2 (variante: PCN incluye PRD)",
+      "examenes": "2023-A#8, 2024-A#7, 2024-C#9, 2025-A#9, 2025-G#8",
+      "frecuencia": 5,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-094",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "El plan de recuperación ante desastres debe...",
+      "opciones": [
+        "incluir mecanismos de respaldo como acuerdos con otros organismos, contratación de servicios de arranque en frío, en templado o en caliente o bien se puede optar por incluir redundancias en las transacciones.",
+        "contar con acuerdos con otras empresas para hacer frente a desastres de larga duración.",
+        "contar con planes de recuperación ante desastres redundantes como salvaguarda frente a eventualidades."
+      ],
+      "correcta": 0,
+      "justificacion": "El PRD prevé respaldos: acuerdos con terceros, servicios de arranque en frío/templado/caliente o redundancia en las transacciones.",
+      "fuente": "Test Tema 10, P1",
+      "examenes": "2023-A#7, 2024-C#8, 2025-A#8, 2025-G#7",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-095",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "El análisis de riesgos:",
+      "opciones": [
+        "Debe emplearse para establecer si es procedente un plan de continuidad de negocios: si apenas hay riesgos no es necesario tal tipo de planificación.",
+        "Es competencia exclusiva del gestor senior que dirige el diseño y gestión del plan de continuidad de negocio.",
+        "Permite determinar el nivel crítico de activos contando con los propietarios de los mismos, lo que permite ponderar si es preciso incorporar salvaguardas específicas que garanticen una rápida recuperación tras una interrupción de servicio."
+      ],
+      "correcta": 2,
+      "justificacion": "El análisis de riesgos pondera la criticidad de cada activo con su propietario para decidir salvaguardas que aceleren la recuperación.",
+      "fuente": "Test Tema 10, P3",
+      "examenes": "2023-A#9, 2024-A#8, 2025-B#7, 2025-G#9",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-096",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "La gestión del personal:",
+      "opciones": [
+        "Es una pieza clave del plan de continuidad de negocio.",
+        "Solo compete a los organismos estatales de control de riesgos y de seguridad en puestos de trabajo.",
+        "Solo debe incluirse en el proceso de reacción a interrupciones y desastres si la actividad de negocio involucra el manejo de materiales inflamables o tóxicos."
+      ],
+      "correcta": 0,
+      "justificacion": "La gestión del personal es pieza clave del PCN: las personas ejecutan los planes de continuidad.",
+      "fuente": "Test Tema 10, P9",
+      "examenes": "2024-B#8, 2025-C#7, 2025-D#8",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-097",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "Según el NIST el plan de continuidad de negocio consta de:",
+      "opciones": [
+        "2 fases.",
+        "3 fases.",
+        "4 fases."
+      ],
+      "correcta": 1,
+      "justificacion": "La opción validada en el examen es 3 fases. Nota: las diapositivas describen cuatro etapas del PCN según el NIST (Inicialización, BIA, Desarrollo y Aprobación); conviene confirmarlo con el profesor.",
+      "fuente": "Test Tema 10, P8",
+      "examenes": "2024-B#9, 2025-C#8, 2025-D#9",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-098",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "El plan de continuidad de negocio:",
+      "opciones": [
+        "Es diseñado por el CIO, esto es, por el responsable del departamento TIC.",
+        "Junto con el Plan de Recuperación ante Desastres (PRD) son el eje de la estrategia de gestión de la continuidad de negocio.",
+        "Solo es necesario en el caso de que nuestra empresa sea un proveedor de servicios incluido en la infraestructura crítica de un país."
+      ],
+      "correcta": 1,
+      "justificacion": "PCN y PRD son, conjuntamente, el eje de la estrategia de gestión de la continuidad de negocio.",
+      "fuente": "Test Tema 10, P2 (variante: PCN incluye PRD)",
+      "examenes": "2024-A#9, 2025-B#8",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-099",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "El arranque en caliente de un sistema de recuperación ante desastres:",
+      "opciones": [
+        "Es una solución solo válida para el corto plazo.",
+        "Es una solución solo válida para el largo plazo.",
+        "Tiene un elevado coste comparada con el arranque en frío."
+      ],
+      "correcta": 2,
+      "justificacion": "El arranque en caliente tiene coste elevado frente al frío, porque mantiene la infraestructura lista y sincronizada.",
+      "fuente": "Test Tema 10, P10",
+      "examenes": "2024-B#7, 2025-D#7",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-100",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "En el contexto de un plan de continuidad de negocio, un error en la cadena de continuidad se denomina:",
+      "opciones": [
+        "ataque.",
+        "interrupción.",
+        "crisis."
+      ],
+      "correcta": 1,
+      "justificacion": "Un fallo en la cadena de continuidad se denomina interrupción: violación del flujo normal de funcionamiento.",
+      "fuente": "Material Tema 10 (terminología BCP)",
+      "examenes": "2024-C#7, 2025-A#7",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-101",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "El plan de recuperación ante desastres:",
+      "opciones": [
+        "Está focalizado fundamentalmente en la reinstauración de los procesos tecnológicos asociados al manejo de datos.",
+        "Involucra a un equipo de trabajo.",
+        "Solo cuenta con personal del departamento TIC."
+      ],
+      "correcta": 0,
+      "justificacion": "El PRD se centra en reinstaurar los procesos tecnológicos del manejo de datos (los sistemas TI).",
+      "fuente": "Test Tema 10, P1",
+      "examenes": "2025-B#9",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-102",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "El gestor senior:",
+      "opciones": [
+        "Debe formar parte del plan de recuperación ante desastres.",
+        "Debe formar parte del plan de recuperación ante desastres e intervenir en el proceso de recuperación.",
+        "Debe formar parte del plan de recuperación ante desastres y estará encargado de la política de comunicación en caso de desastre."
+      ],
+      "correcta": 0,
+      "justificacion": "El gestor senior debe formar parte del PRD como responsable último de las decisiones.",
+      "fuente": "Test Tema 10, P7",
+      "examenes": "2025-C#9",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-103",
+      "tipo": "test",
+      "tema": "11",
+      "temaNombre": "Marco legal y normativo",
+      "enunciado": "La auditoria informática:",
+      "opciones": [
+        "Está basada en el criterio de Daubert.",
+        "Tiene carácter y objetivo probatorio.",
+        "Su objetivo es validar medidas de seguridad adoptadas en correspondencia con marcos legales y normativos, así como con guías de recomendaciones y estándares de certificación."
+      ],
+      "correcta": 2,
+      "justificacion": "La auditoría informática valida las medidas de seguridad frente a marcos legales, normativos, guías y estándares de certificación.",
+      "fuente": "Test Tema 11, P4",
+      "examenes": "2023-A#5, 2024-A#4, 2024-C#6, 2025-A#6, 2025-G#5",
+      "frecuencia": 5,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-104",
+      "tipo": "test",
+      "tema": "11",
+      "temaNombre": "Marco legal y normativo",
+      "enunciado": "Las pruebas informáticas:",
+      "opciones": [
+        "No tienen fuerza probatoria en sede judicial.",
+        "Tienen fuerza probatoria, y solo si existe evidencia directa y se respeta la cadena de custodia.",
+        "Solo tienen valor cuando se investigan delitos de evasión fiscal."
+      ],
+      "correcta": 1,
+      "justificacion": "Las pruebas informáticas tienen fuerza probatoria solo si hay evidencia directa y se respeta la cadena de custodia.",
+      "fuente": "Test Tema 11, P3",
+      "examenes": "2023-A#6, 2024-A#5, 2025-B#4, 2025-G#6",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-105",
+      "tipo": "test",
+      "tema": "11",
+      "temaNombre": "Marco legal y normativo",
+      "enunciado": "¿Cuál de los siguientes no es un principio fundamental de protección de datos?",
+      "opciones": [
+        "Consentimiento de los menores de edad.",
+        "Tratamiento de datos de naturaleza penal.",
+        "Transparencia e información al afectado."
+      ],
+      "correcta": 1,
+      "justificacion": "Tratar datos de naturaleza penal es una categoría especial regulada, no un principio fundamental de protección de datos.",
+      "fuente": "Material Tema 11 (RGPD - principios fundamentales)",
+      "examenes": "2024-B#5, 2025-C#4, 2025-D#5",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-106",
+      "tipo": "test",
+      "tema": "11",
+      "temaNombre": "Marco legal y normativo",
+      "enunciado": "Según la LOPD datos como la ideología de una persona deben protegerse...",
+      "opciones": [
+        "de acuerdo a un nivel bajo de protección.",
+        "de acuerdo a un nivel medio de protección.",
+        "de acuerdo a un nivel alto de protección."
+      ],
+      "correcta": 2,
+      "justificacion": "Datos como la ideología son especialmente protegidos y exigen medidas de nivel alto según la LOPD.",
+      "fuente": "Material Tema 11 (LOPD - datos especialmente protegidos)",
+      "examenes": "2024-B#6, 2025-C#5, 2025-D#6",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-107",
+      "tipo": "test",
+      "tema": "11",
+      "temaNombre": "Marco legal y normativo",
+      "enunciado": "La gobernanza TIC:",
+      "opciones": [
+        "Viene determinada biunívocamente por la gestión de los sistemas y tecnologías de la información y de las comunicaciones.",
+        "Persigue el alineamiento entre objetivos estratégicos y principios tecnológicos de eficacia y eficiencia.",
+        "Está definido exclusivamente por el marco legal dado por el Código Penal, la LOPD y la LSSICE."
+      ],
+      "correcta": 1,
+      "justificacion": "La gobernanza TIC busca alinear los objetivos estratégicos con principios tecnológicos de eficacia y eficiencia.",
+      "fuente": "Test Tema 12, P9",
+      "examenes": "2024-B#1, 2025-D#1",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-108",
+      "tipo": "test",
+      "tema": "11",
+      "temaNombre": "Marco legal y normativo",
+      "enunciado": "El uso de medios tecnológicos, como una red Wi-Fi ajena:",
+      "opciones": [
+        "Es un delito informático si la red está debidamente protegida.",
+        "Es un delito informático en cualquier caso.",
+        "Es un delito informático si se usa dicho medio para perpetrar una acción tipificada como delito por el Código Penal."
+      ],
+      "correcta": 2,
+      "justificacion": "Usar una Wi-Fi ajena es delito informático cuando ese medio sirve para cometer una acción tipificada en el Código Penal.",
+      "fuente": "Test Tema 11, P10",
+      "examenes": "2024-B#4, 2025-D#4",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-109",
+      "tipo": "test",
+      "tema": "11",
+      "temaNombre": "Marco legal y normativo",
+      "enunciado": "Un ejemplo de ciberterrorismo es:",
+      "opciones": [
+        "Es el spam telefónico.",
+        "Ataques DDoS.",
+        "Escalada de privilegios por parte de un empleado que acaba de ser despedido."
+      ],
+      "correcta": 1,
+      "justificacion": "Un ataque DDoS contra infraestructuras es un ejemplo de ciberterrorismo por su finalidad disruptiva a gran escala.",
+      "fuente": "Test Tema 11, P6",
+      "examenes": "2024-C#4, 2025-A#4",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-110",
+      "tipo": "test",
+      "tema": "11",
+      "temaNombre": "Marco legal y normativo",
+      "enunciado": "Un delito informático:",
+      "opciones": [
+        "Es un tipo de delito llevado a cabo por un profesional de la informática o por alguien con competencias avanzadas en TIC.",
+        "Es un delito recogido en el Código Penal que hace uso de la informática como medio u objetivo.",
+        "Es una acción tipificada como delito en la LOPD y que utiliza la informática como medio u objetivo."
+      ],
+      "correcta": 1,
+      "justificacion": "Delito informático es el recogido en el Código Penal que usa la informática como medio o como objetivo.",
+      "fuente": "Test Tema 11, P1",
+      "examenes": "2025-B#6",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-111",
+      "tipo": "test",
+      "tema": "11",
+      "temaNombre": "Marco legal y normativo",
+      "enunciado": "La LSSICE se aplica:",
+      "opciones": [
+        "A todos aquellos negocios que utilicen medios TIC para realizar su actividad o para la promoción de la misma.",
+        "A los delitos de espionaje industrial.",
+        "A la custodia de datos personales."
+      ],
+      "correcta": 0,
+      "justificacion": "La LSSICE se aplica a los negocios que usan medios TIC para su actividad o para promocionarla.",
+      "fuente": "Test Tema 11, P7",
+      "examenes": "2025-C#6",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-112",
+      "tipo": "test",
+      "tema": "12",
+      "temaNombre": "Organismos y certificaciones",
+      "enunciado": "El gobierno de las TIC se apoya:",
+      "opciones": [
+        "En seis principios.",
+        "En cuatro principios.",
+        "En tres principios."
+      ],
+      "correcta": 0,
+      "justificacion": "El gobierno de las TIC según ISO 38500 se apoya en seis principios: responsabilidad, estrategia, adquisición, rendimiento, conformidad y factor humano.",
+      "fuente": "Test Tema 12, P3",
+      "examenes": "2023-A#2, 2024-A#1, 2024-C#3, 2025-A#3, 2025-G#2",
+      "frecuencia": 5,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-113",
+      "tipo": "test",
+      "tema": "12",
+      "temaNombre": "Organismos y certificaciones",
+      "enunciado": "El principio de conformidad compete a:",
+      "opciones": [
+        "El gobierno de negocio.",
+        "El gobierno TIC.",
+        "El gobierno corporativo."
+      ],
+      "correcta": 1,
+      "justificacion": "El principio de conformidad corresponde al gobierno TIC: asegura el cumplimiento de la legislación y las políticas internas.",
+      "fuente": "Test Tema 12, P4",
+      "examenes": "2023-A#1, 2024-C#2, 2025-A#2, 2025-G#1",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-114",
+      "tipo": "test",
+      "tema": "12",
+      "temaNombre": "Organismos y certificaciones",
+      "enunciado": "¿Cuál de los siguientes principios de gobernanza TIC se encarga de satisfacer la legislación vigente?",
+      "opciones": [
+        "Estrategia.",
+        "Conformidad.",
+        "Responsabilidad."
+      ],
+      "correcta": 1,
+      "justificacion": "Conformidad es el principio que vela por satisfacer la legislación vigente y la normativa interna.",
+      "fuente": "Test Tema 12, P2",
+      "examenes": "2023-A#3, 2024-A#2, 2025-B#1, 2025-G#3",
+      "frecuencia": 4,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-115",
+      "tipo": "test",
+      "tema": "12",
+      "temaNombre": "Organismos y certificaciones",
+      "enunciado": "¿Cuál de las siguientes afirmaciones es falsa?",
+      "opciones": [
+        "El gobierno TIC opera ex ante.",
+        "La adquisición y gestión de activos TIC es cometido del gobierno TIC.",
+        "El gobierno TIC opera ex post."
+      ],
+      "correcta": 2,
+      "justificacion": "Es falso que el gobierno TIC opere ex post: dirige y controla de forma anticipada (ex ante), no solo después.",
+      "fuente": "Test Tema 12, P8 (gobierno TIC opera EX ANTE)",
+      "examenes": "2024-B#2, 2025-C#1, 2025-D#2",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-116",
+      "tipo": "test",
+      "tema": "12",
+      "temaNombre": "Organismos y certificaciones",
+      "enunciado": "¿Qué actor no forma parte de la gobernanza TIC de una empresa?",
+      "opciones": [
+        "El usuario final.",
+        "El CIO.",
+        "El auditor."
+      ],
+      "correcta": 0,
+      "justificacion": "El usuario final no es un actor de la gobernanza TIC; esta compete a la dirección y a los órganos de gobierno.",
+      "fuente": "Test Tema 12, P7",
+      "examenes": "2024-B#3, 2025-C#2, 2025-D#3",
+      "frecuencia": 3,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-117",
+      "tipo": "test",
+      "tema": "12",
+      "temaNombre": "Organismos y certificaciones",
+      "enunciado": "A la gobernanza corporativa compete:",
+      "opciones": [
+        "La separación de la propiedad y el control.",
+        "La dirección y control del negocio.",
+        "La dirección y control TIC."
+      ],
+      "correcta": 0,
+      "justificacion": "A la gobernanza corporativa le compete la separación entre propiedad y control de la organización.",
+      "fuente": "Test Tema 12, P10",
+      "examenes": "2024-A#3, 2025-B#2",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-118",
+      "tipo": "test",
+      "tema": "12",
+      "temaNombre": "Organismos y certificaciones",
+      "enunciado": "El principio de ejecución compete a:",
+      "opciones": [
+        "El gobierno de negocio.",
+        "El gobierno TIC.",
+        "El gobierno corporativo."
+      ],
+      "correcta": 0,
+      "justificacion": "El principio de ejecución se sitúa en el plano del gobierno de negocio, no en el de las TIC.",
+      "fuente": "Test Tema 12, P5",
+      "examenes": "2024-C#1, 2025-A#1",
+      "frecuencia": 2,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-119",
+      "tipo": "test",
+      "tema": "12",
+      "temaNombre": "Organismos y certificaciones",
+      "enunciado": "¿Qué norma ISO está más relacionada con el gobierno de las TIC?",
+      "opciones": [
+        "ISO 27001.",
+        "ISO 20200.",
+        "ISO 38500."
+      ],
+      "correcta": 2,
+      "justificacion": "La ISO/IEC 38500 es la norma del gobierno corporativo de las TIC.",
+      "fuente": "Test Tema 12, P1",
+      "examenes": "2025-B#3",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-120",
+      "tipo": "test",
+      "tema": "12",
+      "temaNombre": "Organismos y certificaciones",
+      "enunciado": "La certificación CISA está asociada a:",
+      "opciones": [
+        "ISACA.",
+        "(ISC)2.",
+        "AENOR."
+      ],
+      "correcta": 0,
+      "justificacion": "La certificación CISA la otorga ISACA (auditor de sistemas de información certificado).",
+      "fuente": "Test Tema 12, P6",
+      "examenes": "2025-C#3",
+      "frecuencia": 1,
+      "origen": "examen",
+      "confirmada": true
+    },
+    {
+      "id": "CA-121",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "¿Cuál de los siguientes roles es el responsable final, tanto a nivel empresarial como jurídico, de los activos de información en una organización?",
+      "opciones": [
+        "El administrador de seguridad",
+        "El usuario de la información",
+        "El propietario de la información",
+        "El supervisor"
+      ],
+      "correcta": 2,
+      "justificacion": "El propietario es el responsable último, empresarial y jurídico, de los activos; fija la clasificación y acepta el riesgo.",
+      "fuente": "Diapositivas Tema 2 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-122",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "¿Cuál es la diferencia entre un estándar y una directriz dentro de una política de seguridad?",
+      "opciones": [
+        "El estándar es opcional y la directriz es de obligado cumplimiento",
+        "El estándar regula aspectos técnicos y la directriz aspectos legales",
+        "El estándar es de cumplimiento obligatorio, mientras que la directriz es una recomendación no vinculante",
+        "No existe diferencia práctica"
+      ],
+      "correcta": 2,
+      "justificacion": "El estándar es de cumplimiento obligatorio (su incumplimiento es no conformidad); la directriz es una recomendación orientativa.",
+      "fuente": "Diapositivas Tema 2 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-123",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "¿Qué condiciones deben darse simultáneamente para que exista riesgo en un sistema de información?",
+      "opciones": [
+        "Una amenaza, un ataque activo y un usuario malintencionado",
+        "Un activo, una vulnerabilidad y una amenaza",
+        "Una vulnerabilidad, un impacto económico y un incidente previo",
+        "Un activo de alto valor, una política deficiente y acceso externo"
+      ],
+      "correcta": 1,
+      "justificacion": "Solo hay riesgo si concurren activo, vulnerabilidad y amenaza al mismo tiempo.",
+      "fuente": "Diapositivas Tema 2 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-124",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "En el análisis de compromisos (Trade-off Analysis), ¿qué equilibrio fundamental debe buscarse al diseñar un SGSI?",
+      "opciones": [
+        "Entre el coste de las licencias y el presupuesto del departamento TIC",
+        "Entre la protección de los activos de información y el mantenimiento de la operatividad y eficacia del negocio",
+        "Entre exigencias legales e intereses comerciales",
+        "Entre seguridad perimetral y seguridad física"
+      ],
+      "correcta": 1,
+      "justificacion": "El Trade-off Analysis equilibra la protección de los activos con mantener operativo y eficaz el negocio: la seguridad no debe ser enemiga de la eficacia.",
+      "fuente": "Diapositivas Tema 2 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-125",
+      "tipo": "test",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "¿Cuál de las siguientes configuraciones de servidores distribuye la carga de trabajo entre varios servidores activos?",
+      "opciones": [
+        "Cold-standby",
+        "Hot-standby",
+        "Balanceo de carga",
+        "Backup incremental"
+      ],
+      "correcta": 2,
+      "justificacion": "El balanceo de carga reparte el trabajo entre varios servidores activos en paralelo, sumando disponibilidad y rendimiento.",
+      "fuente": "Diapositivas Tema 3 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-126",
+      "tipo": "test",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "¿Cuál es el objetivo principal de un sistema de detección de intrusos (IDS)?",
+      "opciones": [
+        "Prevenir automáticamente todos los ataques",
+        "Detectar ataques o actividades sospechosas en el sistema",
+        "Cifrar la información de los servidores",
+        "Gestionar permisos de acceso"
+      ],
+      "correcta": 1,
+      "justificacion": "El IDS detecta ataques o actividad sospechosa; no los previene (eso sería un IPS).",
+      "fuente": "Diapositivas Tema 3 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-127",
+      "tipo": "test",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "¿Cuál es la principal diferencia entre criptografía simétrica y asimétrica?",
+      "opciones": [
+        "La simétrica usa dos claves y la asimétrica solo una",
+        "La simétrica usa una única clave compartida, mientras que la asimétrica usa un par de claves pública y privada",
+        "La asimétrica es más rápida para grandes volúmenes",
+        "La simétrica solo se usa para autenticación"
+      ],
+      "correcta": 1,
+      "justificacion": "La simétrica usa una única clave compartida; la asimétrica, un par pública/privada.",
+      "fuente": "Diapositivas Tema 3 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-128",
+      "tipo": "test",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "¿Para qué se utiliza principalmente la criptografía asimétrica en los sistemas de información?",
+      "opciones": [
+        "Para cifrar grandes volúmenes de datos",
+        "Para realizar copias de seguridad",
+        "Para la distribución de claves",
+        "Para reemplazar completamente a la simétrica"
+      ],
+      "correcta": 2,
+      "justificacion": "La asimétrica se emplea sobre todo para distribuir/intercambiar de forma segura la clave de sesión.",
+      "fuente": "Diapositivas Tema 3 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-129",
+      "tipo": "test",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "¿Qué característica debe cumplir una función hash segura? (aparece dos veces en el material)",
+      "opciones": [
+        "Que produzca un resultado mayor que el mensaje original",
+        "Que sea reversible para recuperar el mensaje",
+        "Que sea difícil encontrar dos mensajes distintos con el mismo hash",
+        "Que utilice claves públicas"
+      ],
+      "correcta": 2,
+      "justificacion": "Una hash segura debe ser resistente a colisiones: difícil hallar dos mensajes con el mismo resumen.",
+      "fuente": "Diapositivas Tema 3 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-130",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "¿Cuál es la principal diferencia entre un hub y un switch desde el punto de vista de la seguridad en redes LAN?",
+      "opciones": [
+        "El hub opera en la capa 3 OSI y el switch en la capa 2, lo que hace al hub más seguro.",
+        "El switch crea un dominio de colisión único para todos los nodos, facilitando el sniffing.",
+        "El hub comparte el medio entre todos los nodos, permitiendo a un sniffer capturar todo el tráfico.",
+        "No hay diferencias relevantes de seguridad entre ambos dispositivos."
+      ],
+      "correcta": 2,
+      "justificacion": "El hub comparte el medio con todos los nodos, así que un sniffer captura todo el tráfico; el switch segmenta y lo dificulta.",
+      "fuente": "Diapositivas Tema 4 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-131",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "¿Cuántas capas tiene el modelo TCP/IP en comparación con el modelo OSI?",
+      "opciones": [
+        "Tres capas, frente a las siete del modelo OSI.",
+        "Cuatro capas, frente a las siete del modelo OSI.",
+        "Cinco capas, igual que el modelo OSI simplificado.",
+        "Siete capas, igual que el modelo OSI."
+      ],
+      "correcta": 1,
+      "justificacion": "El modelo TCP/IP tiene cuatro capas frente a las siete del modelo OSI.",
+      "fuente": "Diapositivas Tema 4 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-132",
+      "tipo": "test",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "¿Qué protocolo de seguridad Wi-Fi debe evitarse por sus graves problemas de seguridad?",
+      "opciones": [
+        "WEP (Wired Equivalent Privacy).",
+        "WPA2 (Wi-Fi Protected Access 2).",
+        "IEEE 802.11n.",
+        "PPTP (Point-to-Point Tunneling Protocol)."
+      ],
+      "correcta": 0,
+      "justificacion": "WEP debe evitarse por sus graves fallos de seguridad; WPA2 es el recomendado de las opciones.",
+      "fuente": "Diapositivas Tema 4 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-133",
+      "tipo": "test",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "¿Cuál de los siguientes es un ejemplo de control técnico o lógico?",
+      "opciones": [
+        "La política de rotación de contraseñas y concienciación de empleados.",
+        "Las vallas perimetrales y sistemas de iluminación de zonas de riesgo.",
+        "Los cortafuegos, proxies y listas de control de acceso (ACL).",
+        "Los planes de evacuación ante incendios y los extintores."
+      ],
+      "correcta": 2,
+      "justificacion": "Los cortafuegos, proxies y ACL son controles técnicos/lógicos; las vallas o extintores son físicos y la concienciación es administrativa.",
+      "fuente": "Diapositivas Tema 5 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-134",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "¿Qué caracteriza a la auditoría externa?",
+      "opciones": [
+        "La realizan empleados del departamento de informática.",
+        "Se realiza de forma continua dentro de la empresa.",
+        "La realiza una entidad o profesional ajeno a la organización.",
+        "Solo evalúa procesos operativos."
+      ],
+      "correcta": 2,
+      "justificacion": "La auditoría externa la realiza una entidad o profesional ajeno a la organización, lo que garantiza independencia.",
+      "fuente": "Diapositivas Tema 6 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-135",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "¿Qué tipo de auditoría se centra en analizar evidencias relacionadas con fraudes o conflictos legales?",
+      "opciones": [
+        "Auditoría operativa.",
+        "Auditoría forense.",
+        "Auditoría de certificación.",
+        "Auditoría de proceso."
+      ],
+      "correcta": 1,
+      "justificacion": "La auditoría forense analiza evidencias relacionadas con fraudes o conflictos legales.",
+      "fuente": "Diapositivas Tema 6 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-136",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "¿Qué auditoría analiza la gestión completa de un sistema, incluyendo configuración, control de actividades y mantenimiento?",
+      "opciones": [
+        "Auditoría de producto.",
+        "Auditoría de proceso.",
+        "Auditoría de sistema.",
+        "Auditoría financiera."
+      ],
+      "correcta": 2,
+      "justificacion": "La auditoría de sistema cubre la gestión completa: configuración, control de actividades y mantenimiento.",
+      "fuente": "Diapositivas Tema 6 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-137",
+      "tipo": "test",
+      "tema": "6",
+      "temaNombre": "Tipos de auditoría",
+      "enunciado": "¿Cuál es la principal diferencia entre control interno y auditoría?",
+      "opciones": [
+        "El control interno se realiza de forma continua y la auditoría analiza un momento concreto de la actividad.",
+        "El control interno solo lo realizan auditores externos.",
+        "La auditoría se realiza diariamente y el control interno una vez al año.",
+        "No existe diferencia entre ambos conceptos."
+      ],
+      "correcta": 0,
+      "justificacion": "El control interno es continuo; la auditoría examina un momento concreto de la actividad.",
+      "fuente": "Diapositivas Tema 6 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-138",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "¿Qué diferencia principal existe entre el análisis de vulnerabilidades y el test de penetración?",
+      "opciones": [
+        "El análisis de vulnerabilidades explota fallos mientras que el pentesting solo los detecta.",
+        "El pentesting explota vulnerabilidades para comprobar si se pueden eludir las contramedidas del sistema.",
+        "El análisis de vulnerabilidades es más invasivo que el pentesting.",
+        "Ambos procesos son exactamente iguales."
+      ],
+      "correcta": 1,
+      "justificacion": "El pentesting explota las vulnerabilidades para comprobar si se pueden eludir las contramedidas; el análisis solo las detecta.",
+      "fuente": "Diapositivas Tema 7 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-139",
+      "tipo": "test",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "¿Qué se entiende por artefactos en el contexto del análisis forense digital?",
+      "opciones": [
+        "Programas utilizados para realizar auditorías.",
+        "Trazas o rastros que quedan en un sistema como resultado de actividades o eventos.",
+        "Copias de seguridad de los sistemas.",
+        "Protocolos de comunicación utilizados en redes."
+      ],
+      "correcta": 1,
+      "justificacion": "Los artefactos son las trazas o rastros que deja la actividad en un sistema, base del análisis forense.",
+      "fuente": "Diapositivas Tema 7 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-140",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "¿Cuál es la diferencia entre XSS reflejado y XSS persistente?",
+      "opciones": [
+        "El XSS reflejado solo afecta a servidores Linux y el persistente a servidores Windows.",
+        "El XSS reflejado modifica la base de datos del servidor, mientras que el persistente no deja rastro.",
+        "El XSS reflejado modifica parámetros en la petición HTTP sin alterar el servidor, mientras que el persistente almacena código malicioso en el servidor.",
+        "No existe diferencia real entre ambos tipos; son denominaciones equivalentes."
+      ],
+      "correcta": 2,
+      "justificacion": "El XSS reflejado va en la petición sin alterar el servidor; el persistente almacena el código malicioso en el servidor.",
+      "fuente": "Diapositivas Tema 8 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-141",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "Según el estándar PTES, ¿cuáles son las tres etapas del análisis de vulnerabilidades?",
+      "opciones": [
+        "Detección, explotación y remediación.",
+        "Pruebas, validación e investigación.",
+        "Enumeración, escaneado y cracking.",
+        "Footprinting, fingerprinting y fuzzing."
+      ],
+      "correcta": 1,
+      "justificacion": "Según PTES (2019), el análisis de vulnerabilidades comprende tres etapas: pruebas, validación e investigación.",
+      "fuente": "Diapositivas Tema 8 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-142",
+      "tipo": "test",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "¿Cuál es el objetivo principal del comité de auditoría dentro de una organización?",
+      "opciones": [
+        "Sustituir a los CEOs en la toma de decisiones estratégicas sobre los sistemas de información.",
+        "Desarrollar directamente las mejoras técnicas detectadas tras el proceso de auditoría.",
+        "Asesorar sobre controles internos, prioridades y medios de protección de activos.",
+        "Realizar exclusivamente auditorías externas cuando la dirección ejecutiva lo considere necesario."
+      ],
+      "correcta": 2,
+      "justificacion": "El comité de auditoría asesora sobre controles internos, prioridades y medios de protección de activos.",
+      "fuente": "Diapositivas Tema 9 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-143",
+      "tipo": "test",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "¿Cuál es la principal ventaja de las herramientas DAST frente a las SAST en el análisis de seguridad del software?",
+      "opciones": [
+        "DAST analiza el código fuente sin necesidad de ejecutar el programa, lo que lo hace más rápido.",
+        "DAST permite detectar vulnerabilidades que pasaron inadvertidas en el análisis estático y se aplica durante la ejecución del sistema.",
+        "DAST es más económica que SAST y no requiere personal especializado.",
+        "DAST sustituye completamente a SAST, por lo que no es necesario emplear ambas herramientas."
+      ],
+      "correcta": 1,
+      "justificacion": "DAST analiza durante la ejecución y detecta fallos que el análisis estático (SAST) pasa por alto; se complementan, no se sustituyen.",
+      "fuente": "Diapositivas Tema 9 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-144",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "En el Plan de Continuidad de Negocio, ¿quién tiene la última palabra sobre cualquier decisión que afecta a la gestión y configuración del BCP y es el último responsable de cara a las instancias jurídicas o gubernamentales?",
+      "opciones": [
+        "El comité BCP, formado por representantes de todas las áreas",
+        "Los desarrolladores de los planes de contingencia",
+        "El responsable del departamento TIC (CIO)",
+        "El gestor senior."
+      ],
+      "correcta": 3,
+      "justificacion": "El gestor senior tiene la última palabra sobre el BCP y es el responsable último ante instancias jurídicas o gubernamentales.",
+      "fuente": "Diapositivas Tema 10 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-145",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "En el contexto del PCN, ¿cómo se denomina a una violación intencionada o no del flujo de funcionamiento normal de un sistema de información?",
+      "opciones": [
+        "Catástrofe.",
+        "Desastre.",
+        "Incidente crítico.",
+        "Interrupción."
+      ],
+      "correcta": 3,
+      "justificacion": "Interrupción: violación, intencionada o no, del flujo normal de funcionamiento del sistema. (Confirmado en el material.)",
+      "fuente": "Diapositivas Tema 10 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-146",
+      "tipo": "test",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "¿Cuál de las siguientes opciones describe correctamente el arranque en frío como modalidad de recuperación ante desastres?",
+      "opciones": [
+        "Proporciona ordenadores, servidores y todo el equipamiento necesario, sincronizado con el sistema original.",
+        "Replica todo excepto las aplicaciones del sistema original, requiriendo instalación de software al producirse el desastre.",
+        "Solo ofrece suministro eléctrico, calefacción y aire acondicionado, sin equipamiento informático.",
+        "Es la opción más cara pero garantiza la recuperación más rápida."
+      ],
+      "correcta": 2,
+      "justificacion": "El arranque en frío (cold site) solo aporta espacio acondicionado (energía, clima), sin equipamiento informático.",
+      "fuente": "Diapositivas Tema 10 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-147",
+      "tipo": "test",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "En el análisis de riesgos, ¿cuál de las siguientes estrategias implica que la organización no adopta ninguna contramedida?",
+      "opciones": [
+        "Reducir el riesgo.",
+        "Transferir el riesgo.",
+        "Asumir el riesgo.",
+        "Evitar el riesgo."
+      ],
+      "correcta": 2,
+      "justificacion": "Asumir el riesgo significa no adoptar contramedidas y aceptar las consecuencias.",
+      "fuente": "Diapositivas Tema 2 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-148",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "¿Qué vulnerabilidad aprovecha una deficiente gestión de sesiones de usuario para realizar acciones no autorizadas en una aplicación web?",
+      "opciones": [
+        "Inyección SQL",
+        "Local File Inclusion (LFI).",
+        "Cross Site Scripting (XSS)",
+        "Cross Site Request Forgery (CSRF)."
+      ],
+      "correcta": 3,
+      "justificacion": "El CSRF aprovecha una gestión de sesiones deficiente para ejecutar acciones no autorizadas en nombre del usuario.",
+      "fuente": "Diapositivas Tema 8 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-149",
+      "tipo": "test",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "¿Cuál es la diferencia entre un hacker y un cracker?",
+      "opciones": [
+        "El hacker actúa siempre con fines económicos, mientras que el cracker lo hace por curiosidad",
+        "El hacker identifica vulnerabilidades para plantear soluciones, mientras que el cracker las busca para aprovecharse de ellas",
+        "El hacker trabaja para empresas privadas y el cracker para gobiernos",
+        "No existe ninguna diferencia; ambos términos son sinónimos en el ámbito de la ciberseguridad"
+      ],
+      "correcta": 1,
+      "justificacion": "El hacker identifica vulnerabilidades para proponer soluciones; el cracker las busca para aprovecharse de ellas.",
+      "fuente": "Diapositivas Tema 8 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "CA-150",
+      "tipo": "test",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "¿Qué diferencia fundamental existe entre las pruebas de cumplimiento y las pruebas sustantivas en una auditoría?",
+      "opciones": [
+        "Las pruebas de cumplimiento solo se aplican a sistemas Linux y las sustantivas a sistemas Windows.",
+        "Las pruebas de cumplimiento verifican la presencia de ítems, mientras que las sustantivas confirman el contenido e integridad de la evidencia.",
+        "Las pruebas sustantivas siempre preceden a las de cumplimiento en el proceso de auditoría.",
+        "No existe diferencia real; ambas buscan identificar irregularidades en los sistemas auditados."
+      ],
+      "correcta": 1,
+      "justificacion": "Las pruebas de cumplimiento confirman la presencia de un ítem; las sustantivas confirman el contenido e integridad de la evidencia.",
+      "fuente": "Diapositivas Tema 9 (validado con el material UNIR)",
+      "examenes": "",
+      "frecuencia": 0,
+      "origen": "diapositivas",
+      "confirmada": true
+    }
+  ],
+  "desarrollo": [
+    {
+      "id": "DES-001",
+      "tipo": "desarrollo",
+      "tema": "2",
+      "temaNombre": "Planificación de la seguridad",
+      "enunciado": "Explique la diferencia entre vulnerabilidad y amenaza en el análisis de riesgos.",
+      "puntosClave": [
+        "Vulnerabilidad = debilidad o falta de control propia del activo/sistema; es interna y controlable por la organización.",
+        "La vulnerabilidad existe aunque nadie intente explotarla (p. ej. contraseña débil, software sin parchear, sin cifrado).",
+        "Amenaza = evento o agente externo que puede explotar una vulnerabilidad para causar daño; es independiente de la organización.",
+        "La amenaza no se elimina del todo, solo se previene/monitoriza (ciberdelincuentes, malware, desastres, insiders).",
+        "Una amenaza solo causa daño si encuentra una vulnerabilidad que explotar."
+      ],
+      "respuestaModelo": "Vulnerabilidad: debilidad o falta de control propia del activo/sistema (interna y controlable). Existe aunque nadie la explote. Amenaza: evento o agente externo que puede explotar esa vulnerabilidad para causar daño; independiente de la organización y no eliminable del todo. Clave: la amenaza solo causa daño si hay una vulnerabilidad que explotar.",
+      "fuente": "Material Tema 2 (análisis de riesgos)",
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "DES-002",
+      "tipo": "desarrollo",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "Compare cifrado simétrico y asimétrico (velocidad, complejidad de claves y casos de uso).",
+      "puntosClave": [
+        "Simétrico: una sola clave secreta compartida; claves más pequeñas; mayor velocidad.",
+        "Simétrico se usa para cifrar grandes volúmenes de datos (AES recomendado; DES y RC4 obsoletos).",
+        "Asimétrico: par de claves pública/privada; más lento.",
+        "Asimétrico se usa para intercambio de la clave de sesión, autenticación y firma digital (RSA).",
+        "En la práctica se combinan: la asimétrica transporta la clave, la simétrica cifra los datos."
+      ],
+      "respuestaModelo": "Simétrico: una clave secreta, claves pequeñas, rápido → cifrado de grandes volúmenes (AES). Asimétrico: par pública/privada, más lento → intercambio de claves, autenticación y firma (RSA). Se combinan: la asimétrica protege/transporta la clave de sesión y la simétrica cifra los datos.",
+      "fuente": "Material Tema 3 (criptografía)",
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "DES-003",
+      "tipo": "desarrollo",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "Firma digital: ¿cómo garantiza la integridad y la identidad del firmante?",
+      "puntosClave": [
+        "Se calcula el hash del documento.",
+        "Ese hash se cifra con la clave privada del emisor (eso es la firma).",
+        "El receptor descifra la firma con la clave pública del emisor y recalcula el hash del documento.",
+        "Si ambos hashes coinciden, queda probada la integridad (no se alteró).",
+        "Solo el poseedor de la clave privada pudo firmar → autenticidad/identidad del firmante."
+      ],
+      "respuestaModelo": "Se calcula el hash del documento y se cifra con la clave privada del emisor. El receptor lo descifra con la clave pública y recalcula el hash; si coinciden, se prueba integridad (no se alteró) e identidad (solo el dueño de la clave privada pudo firmar).",
+      "fuente": "Material Tema 3 (firma digital)",
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "DES-004",
+      "tipo": "desarrollo",
+      "tema": "3",
+      "temaNombre": "Protección de activos I",
+      "enunciado": "Modelo de control de acceso: usuario que asigna permisos a sus recursos frente a administrador que asigna acceso según roles.",
+      "puntosClave": [
+        "El usuario asigna permisos sobre sus propios ficheros → DAC (Discretionary Access Control).",
+        "DAC se basa en listas de control de acceso (ACL); ejemplos: Google Drive, Dropbox.",
+        "Una autoridad central/administrador asigna el acceso según el rol o función → RBAC (Role-Based Access Control).",
+        "Ejemplo de RBAC: Active Directory."
+      ],
+      "respuestaModelo": "Si el propio usuario asigna permisos sobre sus recursos → DAC (basado en ACL; Google Drive, Dropbox). Si una autoridad central asigna acceso según el rol del usuario → RBAC (Active Directory).",
+      "fuente": "Material Tema 3 (control de acceso)",
+      "origen": "diapositivas",
+      "confirmada": true
+    },
+    {
+      "id": "DES-005",
+      "tipo": "desarrollo",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "Describa los cuatro modelos de cortafuegos (filtrado de paquetes, proxy de aplicación, proxy de circuito e inspección de estado). Para una empresa pequeña con bajo nivel de riesgo, ¿cuál recomendaría?",
+      "puntosClave": [
+        "Filtrado de paquetes: decide por cabeceras (IP/puerto/protocolo); rápido y barato, sin contexto de sesión.",
+        "Proxy de aplicación: inspecciona el contenido a nivel de aplicación; muy seguro pero más lento y por protocolo.",
+        "Proxy de circuito: valida la sesión (p. ej. handshake) sin inspeccionar el contenido.",
+        "Inspección de estado (stateful): sigue el estado de las conexiones y decide con contexto; equilibrio seguridad/rendimiento.",
+        "Para PYME de bajo riesgo: filtrado de paquetes o stateful sencillo, por coste y simplicidad."
+      ],
+      "respuestaModelo": "Filtrado de paquetes (decide por cabeceras, rápido, sin contexto), proxy de aplicación (inspecciona contenido, muy seguro, lento), proxy de circuito (valida la sesión sin ver el contenido) e inspección de estado (sigue el estado de la conexión, buen equilibrio). Para una PYME de bajo riesgo basta un filtrado de paquetes o un stateful básico, por coste y simplicidad.",
+      "fuente": "Material Tema 4 (cortafuegos)",
+      "origen": "diapositivas",
+      "confirmada": false
+    },
+    {
+      "id": "DES-006",
+      "tipo": "desarrollo",
+      "tema": "4",
+      "temaNombre": "Protección de activos II",
+      "enunciado": "Una organización permite teletrabajo: los empleados se conectan a la red interna desde el exterior. ¿Qué controles de auditoría comprobaría para garantizar la seguridad de la información?",
+      "puntosClave": [
+        "Conexión cifrada mediante VPN (túnel) para todo el acceso remoto.",
+        "Autenticación robusta: doble factor (MFA) y política de contraseñas.",
+        "Cifrado del puesto remoto y de los datos en tránsito y en reposo.",
+        "Control de acceso por roles y mínimo privilegio sobre los recursos internos.",
+        "Registro y monitorización de accesos (logs) y revisión de sesiones.",
+        "Equipos actualizados/parcheados, antivirus y políticas de uso del dispositivo."
+      ],
+      "respuestaModelo": "Comprobaría: acceso por VPN cifrada, autenticación de doble factor, cifrado del equipo y de los datos, control de acceso por roles y mínimo privilegio, registro y monitorización de accesos, y equipos actualizados con antivirus y políticas de uso. El objetivo es proteger confidencialidad, integridad y disponibilidad del acceso remoto.",
+      "fuente": "Material Tema 4 (seguridad en redes)",
+      "origen": "diapositivas",
+      "confirmada": false
+    },
+    {
+      "id": "DES-007",
+      "tipo": "desarrollo",
+      "tema": "5",
+      "temaNombre": "Controles internos de los SGSI",
+      "enunciado": "Va a auditar los controles físicos de la estrategia de suministro eléctrico de un CPD con alta disponibilidad (Tier III/IV). Indique los controles que deberían existir.",
+      "puntosClave": [
+        "Doble acometida eléctrica de proveedores/rutas independientes.",
+        "SAI/UPS para cubrir el corte hasta el arranque de los generadores.",
+        "Grupos electrógenos (generadores diésel) con combustible suficiente y contrato de reposición.",
+        "Redundancia N+1 (o 2N en Tier IV) en líneas, PDUs y climatización asociada.",
+        "Mantenimiento preventivo y pruebas periódicas de conmutación.",
+        "Monitorización del suministro y rutas físicas separadas para evitar punto único de fallo."
+      ],
+      "respuestaModelo": "Debería existir: doble acometida eléctrica independiente, SAI/UPS para cubrir el hueco hasta los generadores, grupos electrógenos con combustible y reposición, redundancia N+1 (2N en Tier IV) en líneas/PDUs/climatización, mantenimiento y pruebas de conmutación periódicas, y monitorización con rutas separadas para no tener un único punto de fallo.",
+      "fuente": "Material Tema 5 (controles físicos)",
+      "origen": "diapositivas",
+      "confirmada": false
+    },
+    {
+      "id": "DES-008",
+      "tipo": "desarrollo",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "Como auditor decide usar fingerprinting para conocer la red. Explique en qué consiste, diferenciando modo activo y pasivo, con ejemplos.",
+      "puntosClave": [
+        "Fingerprinting = identificar sistemas, servicios y versiones (SO, software) de los equipos de la red.",
+        "Activo: se envían paquetes a la máquina y se analizan sus respuestas (p. ej. Nmap -O).",
+        "Activo es más preciso pero detectable (deja rastro/logs).",
+        "Pasivo: se observa el tráfico que la máquina genera sin enviarle nada (p. ej. p0f, sniffing).",
+        "Pasivo es sigiloso pero menos preciso y depende de capturar tráfico."
+      ],
+      "respuestaModelo": "Fingerprinting es identificar SO, servicios y versiones de los equipos. Activo: se envían paquetes y se analizan las respuestas (Nmap -O); más preciso pero detectable. Pasivo: se observa el tráfico generado sin interactuar (p0f, sniffing); sigiloso pero menos preciso.",
+      "fuente": "Material Tema 7 (recolección de información)",
+      "origen": "diapositivas",
+      "confirmada": false
+    },
+    {
+      "id": "DES-009",
+      "tipo": "desarrollo",
+      "tema": "7",
+      "temaNombre": "Metodologías de recolección",
+      "enunciado": "Distinga entre footprinting externo e interno. ¿Cuál representa mayor riesgo de seguridad y por qué?",
+      "puntosClave": [
+        "Footprinting = fase de recopilación de información previa sobre la organización objetivo.",
+        "Externo: información obtenida desde fuera (dominios, IP públicas, OSINT, redes sociales).",
+        "Interno: información obtenida ya dentro de la red (segmentos, equipos, servicios internos).",
+        "El interno representa mayor riesgo: implica que el atacante ya tiene acceso y ve activos críticos no expuestos al exterior."
+      ],
+      "respuestaModelo": "Footprinting es la recopilación previa de información del objetivo. Externo: desde fuera (dominios, IPs públicas, OSINT). Interno: desde dentro de la red (segmentos, equipos y servicios internos). El interno es más peligroso porque supone que el atacante ya está dentro y accede a activos críticos no expuestos al exterior.",
+      "fuente": "Material Tema 7 (footprinting)",
+      "origen": "diapositivas",
+      "confirmada": false
+    },
+    {
+      "id": "DES-010",
+      "tipo": "desarrollo",
+      "tema": "8",
+      "temaNombre": "Análisis de vulnerabilidades",
+      "enunciado": "La inyección SQL inserta código en una web para acceder a datos protegidos y controlar la base de datos. Indique qué tipo de cortafuegos usaría para prevenirla y justifíquelo.",
+      "puntosClave": [
+        "Se usaría un WAF (Web Application Firewall), cortafuegos de aplicación web.",
+        "Trabaja en la capa de aplicación (capa 7) e inspecciona el tráfico HTTP/HTTPS.",
+        "Detecta y bloquea patrones de inyección antes de que lleguen a la base de datos.",
+        "Un cortafuegos de red (filtrado de paquetes/stateful) no ve el contenido de la petición y no detendría la inyección.",
+        "Complemento: consultas parametrizadas y validación de entradas en la aplicación."
+      ],
+      "respuestaModelo": "Un WAF (Web Application Firewall): opera en capa de aplicación e inspecciona el tráfico HTTP/S, detectando y bloqueando patrones de inyección antes de llegar a la base de datos. Un cortafuegos de red no ve el contenido de la petición, así que no lo evitaría. Conviene reforzar con consultas parametrizadas y validación de entradas.",
+      "fuente": "Material Tema 8 (vulnerabilidades web)",
+      "origen": "diapositivas",
+      "confirmada": false
+    },
+    {
+      "id": "DES-011",
+      "tipo": "desarrollo",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "Explique qué son las CAAT (herramientas de auditoría asistidas por computadora) e indique al menos tres tipos.",
+      "puntosClave": [
+        "CAAT = software que ayuda al auditor a obtener y analizar evidencia de forma automatizada sobre grandes volúmenes de datos.",
+        "Permiten pruebas que serían inviables de forma manual y aumentan cobertura y fiabilidad.",
+        "Tipo 1: software de análisis/extracción de datos (p. ej. ACL, IDEA).",
+        "Tipo 2: utilidades y software de propósito general (hojas de cálculo, consultas SQL).",
+        "Tipo 3: software de pruebas/datos de prueba (test data) y de auditoría del propio sistema (utilities, embedded audit modules)."
+      ],
+      "respuestaModelo": "Las CAAT son herramientas que automatizan la obtención y el análisis de evidencia de auditoría sobre grandes volúmenes de datos, permitiendo pruebas inviables manualmente. Tres tipos: software de análisis/extracción de datos (ACL, IDEA), utilidades de propósito general (hojas de cálculo, SQL) y software de datos de prueba / módulos de auditoría embebidos.",
+      "fuente": "Material Tema 9 (CAAT)",
+      "origen": "diapositivas",
+      "confirmada": false
+    },
+    {
+      "id": "DES-012",
+      "tipo": "desarrollo",
+      "tema": "9",
+      "temaNombre": "Proceso de la auditoría",
+      "enunciado": "Explique la diferencia entre análisis de riesgos cuantitativo y cualitativo.",
+      "puntosClave": [
+        "Cuantitativo: asigna valores numéricos/económicos al riesgo (p. ej. SLE, ARO, ALE).",
+        "Cuantitativo es objetivo y permite cálculo coste-beneficio, pero requiere muchos datos y es costoso.",
+        "Cualitativo: valora el riesgo con escalas (alto/medio/bajo) según probabilidad e impacto.",
+        "Cualitativo es rápido y sencillo, pero subjetivo y no da cifras económicas.",
+        "Se suelen combinar: cualitativo para priorizar y cuantitativo para los riesgos críticos."
+      ],
+      "respuestaModelo": "Cuantitativo: asigna valores económicos al riesgo (SLE, ARO, ALE); objetivo y útil para coste-beneficio, pero costoso y exige datos. Cualitativo: usa escalas (alto/medio/bajo) según probabilidad e impacto; rápido y sencillo, pero subjetivo. En la práctica se combinan.",
+      "fuente": "Material Tema 9 (análisis de riesgos)",
+      "origen": "diapositivas",
+      "confirmada": false
+    },
+    {
+      "id": "DES-013",
+      "tipo": "desarrollo",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "Explique en qué consiste un Análisis de Impacto de Negocio (BIA) dentro de un DRP e indique sus aspectos más importantes.",
+      "puntosClave": [
+        "El BIA identifica los procesos críticos del negocio y el impacto de su interrupción en el tiempo.",
+        "Define los objetivos de recuperación: RTO (tiempo máximo de recuperación) y RPO (pérdida máxima de datos asumible).",
+        "Valora el impacto económico, legal y reputacional de cada interrupción.",
+        "Establece prioridades de recuperación y los recursos mínimos necesarios.",
+        "Es la base sobre la que se diseñan las estrategias del DRP/BCP."
+      ],
+      "respuestaModelo": "El BIA identifica los procesos críticos y el impacto de su interrupción a lo largo del tiempo, fijando RTO (tiempo máximo de recuperación) y RPO (pérdida máxima de datos asumible), valorando el impacto económico/legal/reputacional y priorizando qué recuperar primero y con qué recursos. Es la base del diseño del DRP/BCP.",
+      "fuente": "Material Tema 10 (BIA / DRP)",
+      "origen": "diapositivas",
+      "confirmada": false
+    },
+    {
+      "id": "DES-014",
+      "tipo": "desarrollo",
+      "tema": "10",
+      "temaNombre": "Plan de continuidad y PRD",
+      "enunciado": "Indique las diferencias entre un Plan de Continuidad de Negocio (PCN/BCP) y un Plan de Recuperación ante Desastres (PRD/DRP) y cómo se relacionan.",
+      "puntosClave": [
+        "El BCP cubre toda la organización: mantener las funciones esenciales del negocio operativas ante una interrupción.",
+        "El DRP es más acotado y técnico: recuperar los sistemas TI e infraestructura tras un desastre.",
+        "El BCP tiene alcance más amplio (personas, procesos, instalaciones); el DRP se centra en tecnología.",
+        "Relación: el DRP forma parte del BCP; es el componente que restaura los servicios TI dentro de la estrategia global de continuidad.",
+        "Ambos se apoyan en el BIA para fijar prioridades, RTO y RPO."
+      ],
+      "respuestaModelo": "El BCP cubre toda la organización para mantener las funciones esenciales ante una interrupción (personas, procesos, instalaciones). El DRP es más técnico y acotado: recuperar los sistemas TI tras un desastre. El DRP forma parte del BCP (es su componente tecnológico) y ambos se apoyan en el BIA para fijar prioridades, RTO y RPO.",
+      "fuente": "Material Tema 10 (BCP vs DRP)",
+      "origen": "diapositivas",
+      "confirmada": false
+    }
+  ]
+}
